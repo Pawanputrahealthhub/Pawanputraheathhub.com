@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pawanputrahealthhub.com/sitemap.xml
