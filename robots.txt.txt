@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 User-agent: *
 Allow: /
 
 Sitemap: https://pawanputrahealthhub.com/sitemap.xml
+=======
+User-agent: *
+Allow: /
+
+Sitemap: https://pawanputrahealthhub.com/sitemap.xml
+>>>>>>> 5979effd136e64eea3569fd8600c1536635a3ad6
