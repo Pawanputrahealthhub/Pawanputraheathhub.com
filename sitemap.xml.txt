@@ -27,7 +27,10 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pawanputrahealthhub.com/raipur.html</loc>
+    <loc>https://pawanputrahealthhub.com/ambulance-service-indore.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <loc>https://pawanputrahealthhub.com/raipur.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
