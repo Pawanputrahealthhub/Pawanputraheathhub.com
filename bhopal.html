@@ -853,6 +853,31 @@
     </div>
   </div>
 
+  <!-- Quick Action Popup (Call for Booking / View Service) -->
+  <div id="serviceChoiceModal" class="hidden fixed inset-0 z-[1002] bg-slate-950/70 backdrop-blur-sm items-end sm:items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="choiceModalTitle">
+    <div class="modal-panel bg-white w-full sm:max-w-sm rounded-2xl shadow-2xl overflow-hidden">
+      <div class="bg-slate-950 text-white px-5 py-4 flex items-start justify-between gap-3">
+        <div>
+          <div class="text-[10px] font-extrabold tracking-widest uppercase text-red-300">Quick Action</div>
+          <h3 id="choiceModalTitle" class="font-display text-lg font-bold mt-0.5 leading-snug"></h3>
+        </div>
+        <button id="closeChoiceBtn" type="button" class="rounded-lg bg-white/10 hover:bg-white/20 p-1.5 text-white transition-colors" aria-label="Close options">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-3">
+        <a href="tel:+917898585434" class="shine w-full inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm px-5 py-3.5 transition-colors shadow-sm">
+          Call for Booking
+        </a>
+        <button id="choiceViewServiceBtn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-xl border-2 border-slate-900 bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm px-5 py-3.5 transition-colors">
+          View Service
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- Glass-shatter transition overlay -->
   <div id="glassOverlay" class="glass-overlay" aria-hidden="true"></div>
 
@@ -945,6 +970,31 @@
     const modalWaBtn = document.getElementById('modalWaBtn');
     const closeModalBtn = document.getElementById('closeModalBtn');
 
+    // Quick Choice Modal Elements
+    const serviceChoiceModal = document.getElementById('serviceChoiceModal');
+    const choiceModalTitle = document.getElementById('choiceModalTitle');
+    const choiceViewServiceBtn = document.getElementById('choiceViewServiceBtn');
+    const closeChoiceBtn = document.getElementById('closeChoiceBtn');
+    let activeServiceId = null;
+
+    function openChoiceModal(id) {
+      const data = serviceData[id];
+      if (!data) return;
+      activeServiceId = id;
+      choiceModalTitle.textContent = data.title;
+      serviceChoiceModal.classList.remove('hidden');
+      serviceChoiceModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeChoiceModal() {
+      serviceChoiceModal.classList.add('hidden');
+      serviceChoiceModal.classList.remove('flex');
+      if (!serviceModal.classList.contains('open')) {
+        document.body.style.overflow = '';
+      }
+    }
+
     function openServiceModal(id) {
       const data = serviceData[id];
       if (!data) return;
@@ -967,13 +1017,23 @@
     }
 
     document.querySelectorAll('.service-card').forEach(card => {
-      card.addEventListener('click', () => openServiceModal(card.dataset.serviceId));
+      card.addEventListener('click', () => openChoiceModal(card.dataset.serviceId));
       card.addEventListener('keydown', e => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          openServiceModal(card.dataset.serviceId);
+          openChoiceModal(card.dataset.serviceId);
         }
       });
+    });
+
+    choiceViewServiceBtn.addEventListener('click', () => {
+      closeChoiceModal();
+      if (activeServiceId) openServiceModal(activeServiceId);
+    });
+
+    closeChoiceBtn.addEventListener('click', closeChoiceModal);
+    serviceChoiceModal.addEventListener('click', e => {
+      if (e.target === serviceChoiceModal) closeChoiceModal();
     });
 
     closeModalBtn.addEventListener('click', closeServiceModal);
@@ -981,8 +1041,9 @@
       if (e.target === serviceModal) closeServiceModal();
     });
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && serviceModal.classList.contains('open')) {
-        closeServiceModal();
+      if (e.key === 'Escape') {
+        if (!serviceChoiceModal.classList.contains('hidden')) closeChoiceModal();
+        if (serviceModal.classList.contains('open')) closeServiceModal();
       }
     });
 
