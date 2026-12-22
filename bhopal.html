@@ -1027,9 +1027,9 @@
         <a href="tel:+917898585434" class="shine w-full inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm px-5 py-3.5 transition-colors shadow-sm">
           Call for Booking
         </a>
-        <button id="choiceViewServiceBtn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-xl border-2 border-slate-900 bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm px-5 py-3.5 transition-colors">
+        <a id="choiceViewServiceLink" href="bhopal-ambulance-service.html" class="w-full inline-flex items-center justify-center gap-2 rounded-xl border-2 border-slate-900 bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm px-5 py-3.5 transition-colors">
           View Service
-        </button>
+        </a>
       </div>
     </div>
   </div>
@@ -1177,123 +1177,26 @@
     // Quick Choice Modal Elements
     const serviceChoiceModal = document.getElementById('serviceChoiceModal');
     const choiceModalTitle = document.getElementById('choiceModalTitle');
-    const choiceViewServiceBtn = document.getElementById('choiceViewServiceBtn');
+    const choiceViewServiceLink = document.getElementById('choiceViewServiceLink');
     const closeChoiceBtn = document.getElementById('closeChoiceBtn');
-
-    // Dedicated Service Detail Page Elements
-    const serviceDetailPage = document.getElementById('serviceDetailPage');
-    const detailBreadcrumbCurrent = document.getElementById('detailBreadcrumbCurrent');
-    const detailIcon = document.getElementById('detailIcon');
-    const detailBadge = document.getElementById('detailBadge');
-    const detailTitle = document.getElementById('detailTitle');
-    const detailDesc = document.getElementById('detailDesc');
-    const detailOverview = document.getElementById('detailOverview');
-    const detailInclusions = document.getElementById('detailInclusions');
-    const detailChecklist = document.getElementById('detailChecklist');
-    const detailDirectWaBtn = document.getElementById('detailDirectWaBtn');
-    const relatedServicesGrid = document.getElementById('relatedServicesGrid');
-    const backToServicesBtn = document.getElementById('backToServicesBtn');
-
-    // Enquiry Builder Elements
-    const enqName = document.getElementById('enqName');
-    const enqArea = document.getElementById('enqArea');
-    const enqDuration = document.getElementById('enqDuration');
-    const enqNotes = document.getElementById('enqNotes');
-    const builderWaLink = document.getElementById('builderWaLink');
-
+    const servicePages = {
+      ambulance: 'bhopal-ambulance-service.html',
+      homecare: 'bhopal-home-healthcare-support.html',
+      equipment: 'bhopal-medical-equipment-on-rent.html',
+      freezer: 'bhopal-dead-body-freezer-box-on-rent.html',
+      hearse: 'bhopal-hearse-van-shav-vahini.html',
+      shifting: 'bhopal-patient-shifting-hospital-support.html'
+    };
     let activeServiceId = null;
-
-    function updateEnquiryBuilderLink(id) {
-      const data = serviceData[id] || serviceData.ambulance;
-      const parts = [
-        `Hello Pawanputra Health Hub, I need inquiry for: ${data.title} (Bhopal).`
-      ];
-      if (enqName && enqName.value.trim()) parts.push(`Name: ${enqName.value.trim()}`);
-      if (enqArea && enqArea.value.trim()) parts.push(`Area: ${enqArea.value.trim()}`);
-      if (enqDuration && enqDuration.value) parts.push(`Duration/Urgency: ${enqDuration.value}`);
-      if (enqNotes && enqNotes.value.trim()) parts.push(`Notes: ${enqNotes.value.trim()}`);
-      builderWaLink.href = `https://wa.me/917898585434?text=${encodeURIComponent(parts.join(' | '))}`;
-    }
-
-    [enqName, enqArea, enqDuration, enqNotes].forEach(el => {
-      if (el) el.addEventListener('input', () => updateEnquiryBuilderLink(activeServiceId));
-      if (el) el.addEventListener('change', () => updateEnquiryBuilderLink(activeServiceId));
-    });
-
-    function renderRelatedServices(currentId) {
-      relatedServicesGrid.innerHTML = Object.entries(serviceData)
-        .filter(([id]) => id !== currentId)
-        .slice(0, 3)
-        .map(([id, item]) => `
-          <button type="button" data-open-service-page="${id}" class="text-left rounded-xl border border-slate-200 hover:border-red-500 bg-brand-ice hover:bg-white p-4 transition-all">
-            <div class="text-xl">${item.icon}</div>
-            <div class="text-[11px] font-bold text-red-600 mt-2">${item.badge}</div>
-            <div class="font-display font-bold text-slate-900 text-sm mt-1">${item.title}</div>
-            <div class="text-xs font-bold text-slate-700 mt-2">Open Service Page →</div>
-          </button>
-        `).join('');
-
-      relatedServicesGrid.querySelectorAll('[data-open-service-page]').forEach(btn => {
-        btn.addEventListener('click', () => navigateToServicePage(btn.dataset.openServicePage));
-      });
-    }
-
-    function openServiceDetailPage(id, syncHash = true) {
-      const data = serviceData[id];
-      if (!data) return;
-      activeServiceId = id;
-
-      detailBreadcrumbCurrent.textContent = data.title;
-      detailIcon.textContent = data.icon;
-      detailBadge.textContent = data.badge;
-      detailTitle.textContent = data.title;
-      detailDesc.textContent = data.desc;
-      detailOverview.textContent = data.overview;
-      detailInclusions.innerHTML = data.items
-        .map(item => `<li class="flex items-start gap-2"><span class="text-red-600 font-bold">✓</span><span>${item}</span></li>`)
-        .join('');
-      detailChecklist.innerHTML = data.checklist
-        .map(item => `<li class="flex items-start gap-2"><span class="text-slate-900 font-bold">•</span><span>${item}</span></li>`)
-        .join('');
-      detailDirectWaBtn.href = `https://wa.me/917898585434?text=${encodeURIComponent(data.waText)}`;
-      updateEnquiryBuilderLink(id);
-      renderRelatedServices(id);
-
-      document.body.classList.add('service-page-active');
-      serviceDetailPage.classList.remove('hidden');
-      document.body.style.overflow = '';
-
-      if (syncHash) {
-        const targetHash = `#service/${id}`;
-        if (location.hash !== targetHash) {
-          history.pushState({ serviceId: id }, '', targetHash);
-        }
-      }
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function closeServiceDetailPage(targetSection = '#services') {
-      document.body.classList.remove('service-page-active');
-      serviceDetailPage.classList.add('hidden');
-      activeServiceId = null;
-      if (location.hash.startsWith('#service/')) {
-        history.pushState(null, '', targetSection);
-      }
-      const el = document.querySelector(targetSection);
-      if (el) el.scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function navigateToServicePage(id) {
-      closeChoiceModal(false);
-      closeServiceModal(false);
-      openServiceDetailPage(id, true);
-    }
 
     function openChoiceModal(id) {
       const data = serviceData[id];
       if (!data) return;
       activeServiceId = id;
       choiceModalTitle.textContent = data.title;
+      choiceViewServiceLink.href = id === 'freezer'
+        ? 'bhopal-dead-body-freezer-box-on-rent.html'
+        : (servicePages[id] || 'bhopal-ambulance-service.html');
       serviceChoiceModal.classList.remove('hidden');
       serviceChoiceModal.classList.add('flex');
       document.body.style.overflow = 'hidden';
@@ -1336,47 +1239,11 @@
           openChoiceModal(card.dataset.serviceId);
         }
       });
-      const detailBtn = card.querySelector('.open-service-btn');
-      if (detailBtn) {
-        detailBtn.addEventListener('click', e => {
-          e.stopPropagation();
-          navigateToServicePage(card.dataset.serviceId);
-        });
-      }
     });
 
-    choiceViewServiceBtn.addEventListener('click', () => {
-      const idToOpen = activeServiceId;
+    choiceViewServiceLink.addEventListener('click', () => {
       closeChoiceModal(false);
-      if (idToOpen) openServiceDetailPage(idToOpen, true);
     });
-
-    backToServicesBtn.addEventListener('click', () => closeServiceDetailPage('#services'));
-    document.querySelectorAll('[data-back-to-bhopal]').forEach(link => {
-      link.addEventListener('click', e => {
-        e.preventDefault();
-        closeServiceDetailPage(link.getAttribute('href') || '#services');
-      });
-    });
-
-    function handleHashRoute() {
-      const hash = location.hash || '';
-      if (hash.startsWith('#service/')) {
-        const id = hash.replace('#service/', '').trim();
-        if (serviceData[id]) {
-          openServiceDetailPage(id, false);
-          return;
-        }
-      }
-      if (document.body.classList.contains('service-page-active')) {
-        document.body.classList.remove('service-page-active');
-        serviceDetailPage.classList.add('hidden');
-      }
-    }
-
-    window.addEventListener('hashchange', handleHashRoute);
-    window.addEventListener('popstate', handleHashRoute);
-    handleHashRoute();
 
     closeChoiceBtn.addEventListener('click', () => closeChoiceModal(true));
     serviceChoiceModal.addEventListener('click', e => {
