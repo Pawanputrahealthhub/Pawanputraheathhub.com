@@ -203,6 +203,22 @@
       position: relative;
       z-index: 2;
     }
+    /* Dedicated Service Detail Page View (multi-view SPA inside bhopal.html) */
+    #serviceDetailPage {
+      position: relative;
+      z-index: 20;
+      min-height: calc(100vh - 112px);
+      animation: detailPageIn .28s cubic-bezier(.22, 1, .36, 1) forwards;
+    }
+    @keyframes detailPageIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    body.service-page-active #home,
+    body.service-page-active section:not(#serviceDetailPage),
+    body.service-page-active #mainLandingSections {
+      display: none !important;
+    }
     /* Service Detail Modal Animation */
     #serviceModal.open {
       display: flex;
@@ -314,6 +330,7 @@
   </header>
 
   <main>
+    <div id="mainLandingSections">
     <!-- Hero Section -->
     <section id="home" class="hero text-white py-20 sm:py-28 section-wrap">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -785,6 +802,145 @@
         </div>
       </div>
     </section>
+    </div>
+
+    <!-- Dedicated Full-Screen Service Detail Page View (#service/<id>) -->
+    <section id="serviceDetailPage" class="hidden py-10 sm:py-14" aria-live="polite">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <!-- Top Navigation Bar: Back + Breadcrumb -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white rounded-2xl border border-slate-200 p-4 sm:px-6 shadow-sm">
+          <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-600">
+            <a href="#home" data-back-to-bhopal class="font-semibold hover:text-red-600">Bhopal</a>
+            <span class="text-slate-400">/</span>
+            <a href="#services" data-back-to-bhopal class="font-semibold hover:text-red-600">Services</a>
+            <span class="text-slate-400">/</span>
+            <span id="detailBreadcrumbCurrent" class="font-bold text-slate-900">Service Detail</span>
+          </div>
+          <button id="backToServicesBtn" type="button" class="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-red-600 text-white font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors shrink-0">
+            ← Back to Bhopal Services
+          </button>
+        </div>
+
+        <!-- Hero Banner for Selected Service -->
+        <div class="rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-white p-6 sm:p-10 shadow-xl border border-slate-800">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="max-w-3xl space-y-3">
+              <div class="inline-flex items-center gap-2 rounded-full bg-red-500/20 border border-red-300/30 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-red-200">
+                <span id="detailIcon" class="text-base">🚑</span>
+                <span id="detailBadge">Service • Bhopal</span>
+              </div>
+              <h1 id="detailTitle" class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"></h1>
+              <p id="detailDesc" class="text-slate-200 text-sm sm:text-base leading-relaxed"></p>
+            </div>
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+              <a id="detailDirectCallBtn" href="tel:+917898585434" class="shine inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm px-6 py-3.5 shadow-lg">
+                Call 7898585434
+              </a>
+              <a id="detailDirectWaBtn" href="https://wa.me/917898585434" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 shadow-lg">
+                WhatsApp Now
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Content Grid: Overview, Inclusions, Checklist + Enquiry Builder -->
+        <div class="grid lg:grid-cols-3 gap-6 items-start">
+          <div class="lg:col-span-2 space-y-6">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+              <h2 class="font-display text-2xl font-bold text-slate-900">Service Overview</h2>
+              <p id="detailOverview" class="text-slate-600 mt-3 leading-relaxed text-sm sm:text-base"></p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-6">
+              <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                <h3 class="font-display text-lg font-bold text-slate-900 mb-3">What's Included</h3>
+                <ul id="detailInclusions" class="space-y-2.5 text-sm text-slate-700"></ul>
+              </div>
+              <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                <h3 class="font-display text-lg font-bold text-slate-900 mb-3">Equipment &amp; Specs Checklist</h3>
+                <ul id="detailChecklist" class="space-y-2.5 text-sm text-slate-700"></ul>
+              </div>
+            </div>
+
+            <!-- MP Nagar Office Map Inside Service Page -->
+            <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+              <div class="p-5 sm:p-6 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-red-600">Bhopal Dispatch Hub</span>
+                  <h3 class="font-display text-xl font-bold text-slate-900 mt-0.5">MP Nagar, Bhopal Office Location</h3>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=MP+Nagar+Bhopal+Madhya+Pradesh" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-xl bg-slate-900 hover:bg-red-600 text-white font-bold text-xs px-4 py-2.5 transition-colors">
+                  Open in Google Maps →
+                </a>
+              </div>
+              <div class="h-72 bg-slate-100">
+                <iframe
+                  title="Pawanputra Health Hub Bhopal Office Map"
+                  src="https://www.google.com/maps?q=MP+Nagar,+Bhopal,+Madhya+Pradesh,+India&output=embed"
+                  width="100%"
+                  height="100%"
+                  style="border:0;"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  class="w-full h-full block">
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Booking Form / Enquiry Builder -->
+          <aside class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm lg:sticky lg:top-24 space-y-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-red-600">Instant Enquiry Builder</span>
+              <h2 class="font-display text-xl font-bold text-slate-900 mt-1">Book or Request Quote</h2>
+              <p class="text-xs text-slate-600 mt-1">Fill details to generate a pre-filled WhatsApp enquiry or call 7898585434.</p>
+            </div>
+            <form id="serviceEnquiryForm" class="space-y-3 text-sm">
+              <div>
+                <label for="enqName" class="block font-semibold text-slate-700 mb-1">Your Name</label>
+                <input id="enqName" type="text" placeholder="e.g. Rajesh Sharma" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:border-red-600">
+              </div>
+              <div>
+                <label for="enqArea" class="block font-semibold text-slate-700 mb-1">Bhopal Area / Landmark</label>
+                <input id="enqArea" type="text" placeholder="e.g. MP Nagar, Arera Colony, Kolar" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:border-red-600">
+              </div>
+              <div>
+                <label for="enqDuration" class="block font-semibold text-slate-700 mb-1">Urgency / Duration</label>
+                <select id="enqDuration" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 bg-white focus:outline-none focus:border-red-600">
+                  <option value="Immediate / 24x7 Emergency">Immediate / 24×7 Emergency</option>
+                  <option value="1 Day / Short Term">1 Day / Short Term</option>
+                  <option value="Weekly Rental">Weekly Rental</option>
+                  <option value="Monthly Rental">Monthly Rental</option>
+                </select>
+              </div>
+              <div>
+                <label for="enqNotes" class="block font-semibold text-slate-700 mb-1">Requirement Notes</label>
+                <textarea id="enqNotes" rows="2" placeholder="Oxygen concentrator, ICU bed, hospital name..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:border-red-600"></textarea>
+              </div>
+              <div class="pt-1 space-y-2.5">
+                <a id="builderWaLink" href="https://wa.me/917898585434" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-sm px-4 py-3.5 shadow-sm">
+                  Send WhatsApp Enquiry
+                </a>
+                <a href="tel:+917898585434" class="shine w-full inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm px-4 py-3.5 shadow-sm">
+                  Call 7898585434 Now
+                </a>
+              </div>
+            </form>
+          </aside>
+        </div>
+
+        <!-- Related Bhopal Services -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-red-600">Explore More</span>
+              <h2 class="font-display text-2xl font-bold text-slate-900 mt-0.5">Related Bhopal Services</h2>
+            </div>
+          </div>
+          <div id="relatedServicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Footer -->
@@ -882,12 +1038,14 @@
   <div id="glassOverlay" class="glass-overlay" aria-hidden="true"></div>
 
   <script>
-    // Detailed data for each Pawanputra Bhopal Service modal
+    // Detailed data for each Pawanputra Bhopal Service page & modal
     const serviceData = {
       ambulance: {
+        icon: '🚑',
         badge: '01 • Emergency Transport • Bhopal',
         title: 'Pawanputra Ambulance Service in Bhopal',
         desc: 'Fast, reliable 24×7 ambulance booking assistance across Bhopal and intercity routes for emergency hospital transfers, critical care shifting, and planned medical appointments.',
+        overview: 'Our Bhopal dispatch desk coordinates ICU, ventilator, oxygen, and BLS/ALS ambulances for urgent hospital admissions, inter-hospital transfers, and outstation patient shifting. Confirm vehicle type, ETA, and charges directly on 7898585434.',
         items: [
           'ICU / Critical Care Ambulance with life-support setup enquiry',
           'Ventilator & Oxygen Ambulance availability enquiry',
@@ -895,12 +1053,20 @@
           'Hospital-to-hospital & home-to-hospital transfers across Bhopal',
           'Outstation / intercity patient transfer coordination'
         ],
+        checklist: [
+          'Patient pickup address & hospital destination',
+          'Oxygen flow / ventilator requirement confirmation',
+          'Attendant seating & luggage coordination',
+          '24×7 helpline confirmation on +91 7898585434'
+        ],
         waText: 'Hello Pawanputra Health Hub, I need Pawanputra Ambulance Service in Bhopal. Please share availability and charges.'
       },
       homecare: {
+        icon: '🏠',
         badge: '02 • Home Care • Bhopal',
         title: 'Pawanputra Home Healthcare Support',
         desc: 'Compassionate home-care coordination for families managing patient recovery at home after hospital discharge or caring for elderly loved ones in Bhopal.',
+        overview: 'Transitioning from hospital to home requires clear setup and dependable support. We help Bhopal families coordinate attendant enquiries, elderly care assistance, and bedside medical equipment readiness.',
         items: [
           'Patient care & trained attendant enquiry',
           'Elderly care & daily assistance support',
@@ -908,12 +1074,20 @@
           'Complete home medical equipment setup guidance',
           'Flexible care requirement planning as advised by clinicians'
         ],
+        checklist: [
+          'Treating doctor instructions & discharge summary notes',
+          'Room space & power socket check for home devices',
+          'Shift duration (day, night, or 24×7) enquiry',
+          'Direct coordination via +91 7898585434'
+        ],
         waText: 'Hello Pawanputra Health Hub, I need Pawanputra Home Healthcare Support in Bhopal.'
       },
       equipment: {
+        icon: '🛏️',
         badge: '03 • Equipment Rental • Bhopal',
         title: 'Pawanputra Medical Equipment on Rent',
         desc: 'Clean, checked hospital-grade and home-care medical equipment available for rental across Bhopal with doorstep delivery and installation guidance.',
+        overview: 'Rent hospital beds, oxygen concentrators, BiPAP/CPAP machines, suction units, monitors, and mobility aids in Bhopal for short-term or extended recovery without high upfront purchase costs.',
         items: [
           'Hospital beds: Manual, Semi-Fowler, Fowler & Electric ICU beds',
           'Oxygen concentrators (5L / 10L) & oxygen cylinders',
@@ -921,41 +1095,71 @@
           'Multipara patient monitors & pulse oximeters',
           'Wheelchairs, commode chairs, walkers & air mattresses'
         ],
+        checklist: [
+          'Equipment model & clinician prescription confirmation',
+          'Rental duration, refundable deposit & delivery fee check',
+          'Basic demo & power backup readiness at home',
+          'Scheduled pickup when no longer required'
+        ],
         waText: 'Hello Pawanputra Health Hub, I need Pawanputra Medical Equipment on Rent in Bhopal. Please share rates and availability.'
       },
       freezer: {
+        icon: '❄️',
         badge: '04 • Mortuary Support • Bhopal',
         title: 'Pawanputra Dead Body Freezer Box on Rent',
         desc: 'Respectful, prompt dead body freezer box rental and placement assistance for temporary preservation at home or hospital in Bhopal.',
+        overview: 'Designed for dignified temporary preservation during family darshan, prayer gatherings, or outstation relative arrival across Bhopal. Confirm unit availability, power requirement, and placement timing on call.',
         items: [
           '24×7 dead body freezer box booking enquiry',
           'Home or hospital placement and setup coordination',
           'Flexible duration options with transparent charges',
           'Pickup and return coordination across Bhopal areas'
         ],
+        checklist: [
+          'Ground-floor or lift access confirmation for placement',
+          'Continuous AC power point availability check',
+          'Expected preservation duration & handover schedule',
+          'Direct 24×7 helpline: +91 7898585434'
+        ],
         waText: 'Hello Pawanputra Health Hub, I need Pawanputra Dead Body Freezer Box on Rent in Bhopal.'
       },
       hearse: {
+        icon: '🕊️',
         badge: '05 • Family Assistance • Bhopal',
         title: 'Pawanputra Hearse Van & Shav Vahini',
         desc: 'Dignified hearse van (shav vahini) transport and Antim Sanskar assistance coordination to support families during difficult times in Bhopal.',
+        overview: 'We assist families in Bhopal with respectful hearse van / shav vahini scheduling for hospital-to-home transfers, local cremation grounds, and outstation journeys.',
         items: [
           'Hearse van / Shav Vahini booking assistance',
           'Local Bhopal and outstation dead body transport enquiry',
           'Hospital-to-home and cremation ground coordination',
           'Antim Sanskar support & arrangement enquiry'
         ],
+        checklist: [
+          'Pickup location (hospital or residence) & route details',
+          'Destination cremation ground or outstation city',
+          'Estimated departure window & family contact',
+          '24×7 dispatch desk: +91 7898585434'
+        ],
         waText: 'Hello Pawanputra Health Hub, I need Pawanputra Hearse Van / Shav Vahini assistance in Bhopal.'
       },
       shifting: {
+        icon: '🩺',
         badge: '06 • Patient Support • Bhopal',
         title: 'Pawanputra Patient Shifting & Hospital Support',
         desc: 'End-to-end coordination for safe, comfortable patient movement and required equipment when shifting between home and hospitals in Bhopal.',
+        overview: 'Coordinate discharge transport, bed-to-ambulance movement, wheelchairs/stretchers, and synchronized home equipment setup so your loved one returns home smoothly.',
         items: [
           'Bed-to-ambulance safe patient transfer enquiry',
           'Planned hospital discharge transport coordination',
           'Wheelchair, stretcher & mobility aid support',
           'Synchronized home medical equipment delivery'
+        ],
+        checklist: [
+          'Discharge clearance time & ward/floor details',
+          'Mobility support (stretcher, wheelchair, attendant)',
+          'Home bed or oxygen readiness before arrival',
+          'Booking confirmation on +91 7898585434'
         ],
         waText: 'Hello Pawanputra Health Hub, I need Pawanputra Patient Shifting & Hospital Support in Bhopal.'
       }
@@ -975,7 +1179,115 @@
     const choiceModalTitle = document.getElementById('choiceModalTitle');
     const choiceViewServiceBtn = document.getElementById('choiceViewServiceBtn');
     const closeChoiceBtn = document.getElementById('closeChoiceBtn');
+
+    // Dedicated Service Detail Page Elements
+    const serviceDetailPage = document.getElementById('serviceDetailPage');
+    const detailBreadcrumbCurrent = document.getElementById('detailBreadcrumbCurrent');
+    const detailIcon = document.getElementById('detailIcon');
+    const detailBadge = document.getElementById('detailBadge');
+    const detailTitle = document.getElementById('detailTitle');
+    const detailDesc = document.getElementById('detailDesc');
+    const detailOverview = document.getElementById('detailOverview');
+    const detailInclusions = document.getElementById('detailInclusions');
+    const detailChecklist = document.getElementById('detailChecklist');
+    const detailDirectWaBtn = document.getElementById('detailDirectWaBtn');
+    const relatedServicesGrid = document.getElementById('relatedServicesGrid');
+    const backToServicesBtn = document.getElementById('backToServicesBtn');
+
+    // Enquiry Builder Elements
+    const enqName = document.getElementById('enqName');
+    const enqArea = document.getElementById('enqArea');
+    const enqDuration = document.getElementById('enqDuration');
+    const enqNotes = document.getElementById('enqNotes');
+    const builderWaLink = document.getElementById('builderWaLink');
+
     let activeServiceId = null;
+
+    function updateEnquiryBuilderLink(id) {
+      const data = serviceData[id] || serviceData.ambulance;
+      const parts = [
+        `Hello Pawanputra Health Hub, I need inquiry for: ${data.title} (Bhopal).`
+      ];
+      if (enqName && enqName.value.trim()) parts.push(`Name: ${enqName.value.trim()}`);
+      if (enqArea && enqArea.value.trim()) parts.push(`Area: ${enqArea.value.trim()}`);
+      if (enqDuration && enqDuration.value) parts.push(`Duration/Urgency: ${enqDuration.value}`);
+      if (enqNotes && enqNotes.value.trim()) parts.push(`Notes: ${enqNotes.value.trim()}`);
+      builderWaLink.href = `https://wa.me/917898585434?text=${encodeURIComponent(parts.join(' | '))}`;
+    }
+
+    [enqName, enqArea, enqDuration, enqNotes].forEach(el => {
+      if (el) el.addEventListener('input', () => updateEnquiryBuilderLink(activeServiceId));
+      if (el) el.addEventListener('change', () => updateEnquiryBuilderLink(activeServiceId));
+    });
+
+    function renderRelatedServices(currentId) {
+      relatedServicesGrid.innerHTML = Object.entries(serviceData)
+        .filter(([id]) => id !== currentId)
+        .slice(0, 3)
+        .map(([id, item]) => `
+          <button type="button" data-open-service-page="${id}" class="text-left rounded-xl border border-slate-200 hover:border-red-500 bg-brand-ice hover:bg-white p-4 transition-all">
+            <div class="text-xl">${item.icon}</div>
+            <div class="text-[11px] font-bold text-red-600 mt-2">${item.badge}</div>
+            <div class="font-display font-bold text-slate-900 text-sm mt-1">${item.title}</div>
+            <div class="text-xs font-bold text-slate-700 mt-2">Open Service Page →</div>
+          </button>
+        `).join('');
+
+      relatedServicesGrid.querySelectorAll('[data-open-service-page]').forEach(btn => {
+        btn.addEventListener('click', () => navigateToServicePage(btn.dataset.openServicePage));
+      });
+    }
+
+    function openServiceDetailPage(id, syncHash = true) {
+      const data = serviceData[id];
+      if (!data) return;
+      activeServiceId = id;
+
+      detailBreadcrumbCurrent.textContent = data.title;
+      detailIcon.textContent = data.icon;
+      detailBadge.textContent = data.badge;
+      detailTitle.textContent = data.title;
+      detailDesc.textContent = data.desc;
+      detailOverview.textContent = data.overview;
+      detailInclusions.innerHTML = data.items
+        .map(item => `<li class="flex items-start gap-2"><span class="text-red-600 font-bold">✓</span><span>${item}</span></li>`)
+        .join('');
+      detailChecklist.innerHTML = data.checklist
+        .map(item => `<li class="flex items-start gap-2"><span class="text-slate-900 font-bold">•</span><span>${item}</span></li>`)
+        .join('');
+      detailDirectWaBtn.href = `https://wa.me/917898585434?text=${encodeURIComponent(data.waText)}`;
+      updateEnquiryBuilderLink(id);
+      renderRelatedServices(id);
+
+      document.body.classList.add('service-page-active');
+      serviceDetailPage.classList.remove('hidden');
+      document.body.style.overflow = '';
+
+      if (syncHash) {
+        const targetHash = `#service/${id}`;
+        if (location.hash !== targetHash) {
+          history.pushState({ serviceId: id }, '', targetHash);
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeServiceDetailPage(targetSection = '#services') {
+      document.body.classList.remove('service-page-active');
+      serviceDetailPage.classList.add('hidden');
+      activeServiceId = null;
+      if (location.hash.startsWith('#service/')) {
+        history.pushState(null, '', targetSection);
+      }
+      const el = document.querySelector(targetSection);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function navigateToServicePage(id) {
+      closeChoiceModal(false);
+      closeServiceModal(false);
+      openServiceDetailPage(id, true);
+    }
 
     function openChoiceModal(id) {
       const data = serviceData[id];
@@ -987,10 +1299,10 @@
       document.body.style.overflow = 'hidden';
     }
 
-    function closeChoiceModal() {
+    function closeChoiceModal(restoreScroll = true) {
       serviceChoiceModal.classList.add('hidden');
       serviceChoiceModal.classList.remove('flex');
-      if (!serviceModal.classList.contains('open')) {
+      if (restoreScroll && !serviceModal.classList.contains('open')) {
         document.body.style.overflow = '';
       }
     }
@@ -1010,10 +1322,10 @@
       document.body.style.overflow = 'hidden';
     }
 
-    function closeServiceModal() {
+    function closeServiceModal(restoreScroll = true) {
       serviceModal.classList.remove('open');
       serviceModal.classList.add('hidden');
-      document.body.style.overflow = '';
+      if (restoreScroll) document.body.style.overflow = '';
     }
 
     document.querySelectorAll('.service-card').forEach(card => {
@@ -1024,26 +1336,62 @@
           openChoiceModal(card.dataset.serviceId);
         }
       });
+      const detailBtn = card.querySelector('.open-service-btn');
+      if (detailBtn) {
+        detailBtn.addEventListener('click', e => {
+          e.stopPropagation();
+          navigateToServicePage(card.dataset.serviceId);
+        });
+      }
     });
 
     choiceViewServiceBtn.addEventListener('click', () => {
-      closeChoiceModal();
-      if (activeServiceId) openServiceModal(activeServiceId);
+      const idToOpen = activeServiceId;
+      closeChoiceModal(false);
+      if (idToOpen) openServiceDetailPage(idToOpen, true);
     });
 
-    closeChoiceBtn.addEventListener('click', closeChoiceModal);
+    backToServicesBtn.addEventListener('click', () => closeServiceDetailPage('#services'));
+    document.querySelectorAll('[data-back-to-bhopal]').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        closeServiceDetailPage(link.getAttribute('href') || '#services');
+      });
+    });
+
+    function handleHashRoute() {
+      const hash = location.hash || '';
+      if (hash.startsWith('#service/')) {
+        const id = hash.replace('#service/', '').trim();
+        if (serviceData[id]) {
+          openServiceDetailPage(id, false);
+          return;
+        }
+      }
+      if (document.body.classList.contains('service-page-active')) {
+        document.body.classList.remove('service-page-active');
+        serviceDetailPage.classList.add('hidden');
+      }
+    }
+
+    window.addEventListener('hashchange', handleHashRoute);
+    window.addEventListener('popstate', handleHashRoute);
+    handleHashRoute();
+
+    closeChoiceBtn.addEventListener('click', () => closeChoiceModal(true));
     serviceChoiceModal.addEventListener('click', e => {
-      if (e.target === serviceChoiceModal) closeChoiceModal();
+      if (e.target === serviceChoiceModal) closeChoiceModal(true);
     });
 
-    closeModalBtn.addEventListener('click', closeServiceModal);
+    closeModalBtn.addEventListener('click', () => closeServiceModal(true));
     serviceModal.addEventListener('click', e => {
-      if (e.target === serviceModal) closeServiceModal();
+      if (e.target === serviceModal) closeServiceModal(true);
     });
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape') {
-        if (!serviceChoiceModal.classList.contains('hidden')) closeChoiceModal();
-        if (serviceModal.classList.contains('open')) closeServiceModal();
+        if (!serviceChoiceModal.classList.contains('hidden')) closeChoiceModal(true);
+        else if (serviceModal.classList.contains('open')) closeServiceModal(true);
+        else if (document.body.classList.contains('service-page-active')) closeServiceDetailPage('#services');
       }
     });
 
