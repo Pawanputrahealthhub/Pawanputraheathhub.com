@@ -2,211 +2,1193 @@
 <html lang="en-IN" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ambulance & Medical Equipment on Rent in Indore | Pawanputra Health Hub</title>
-  <meta name="description" content="Pawanputra Health Hub Indore: 24x7 ambulance service, ICU ambulance, oxygen support, hospital beds and medical equipment on rent, dead body freezer box and hearse van assistance. Call 7898585434.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawanputra Ambulance &amp; Medical Equipment on Rent in Indore | Pawanputra Health Hub</title>
+  <meta name="description" content="Pawanputra Health Hub Indore: 24x7 Pawanputra Ambulance Service, ICU ambulance, oxygen support, Medical Equipment on Rent, Dead Body Freezer Box on Rent and Hearse Van assistance. Call 7898585434.">
+  <meta name="keywords" content="Pawanputra Ambulance Indore, Pawanputra Dead Body Freezer Box on Rent Indore, ambulance service in Indore, 24 hour ambulance Indore, ICU ambulance Indore, medical equipment on rent Indore, hospital bed on rent Indore, oxygen concentrator on rent Indore, hearse van Indore, shav vahini Indore, home healthcare Indore">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#101827">
   <link rel="canonical" href="https://pawanputrahealthhub.in/indore.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pawanputra Health Hub | Indore Ambulance &amp; Home Healthcare">
+  <meta property="og:description" content="24x7 Pawanputra Ambulance support, medical equipment on rent, home healthcare, dead body freezer box and dignified family support in Indore.">
+  <meta property="og:locale" content="en_IN">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = {theme:{extend:{fontFamily:{sans:['Plus Jakarta Sans','sans-serif'],display:['Space Grotesk','sans-serif']},colors:{brand:{red:'#E1251B',dark:'#B91C14',navy:'#101827',ice:'#F5F7FB'},wa:'#20A65A'}}}};
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              red: '#E1251B',
+              dark: '#B91C14',
+              navy: '#101827',
+              ice: '#F5F7FB'
+            },
+            wa: '#20A65A'
+          }
+        }
+      }
+    };
   </script>
   <style>
-    *{box-sizing:border-box}
-    body{font-family:'Plus Jakarta Sans',sans-serif}
-    #scrollProgress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#e1251b,#ff9b54,#e1251b);z-index:1000}
-    .ambient-bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-    .blob{position:absolute;border-radius:50%;filter:blur(85px);opacity:.35;animation:floatBlob 18s ease-in-out infinite alternate}
-    .blob.one{width:380px;height:380px;background:#0d9488;top:10%;left:-100px}
-    .blob.two{width:420px;height:420px;background:#e1251b;bottom:5%;right:-120px;animation-delay:-6s}
-    @keyframes floatBlob{0%{transform:translate(0,0) scale(1)}50%{transform:translate(45px,-35px) scale(1.08)}100%{transform:translate(-30px,40px) scale(.95)}}
-    #siteParticleCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-    .hero{background:linear-gradient(105deg,rgba(10,17,31,.94),rgba(10,17,31,.72)),url('indore-ambulance-bg.jpg') center/cover no-repeat;position:relative;overflow:hidden}
-    .reveal{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.22,1,.36,1),transform .75s cubic-bezier(.22,1,.36,1)}
-    .reveal.visible{opacity:1;transform:translateY(0)}
-    .service-card{position:relative;overflow:hidden;transition:transform .35s,border-color .3s,box-shadow .35s;will-change:transform}
-    .service-card:before{content:"";position:absolute;inset:0;background:radial-gradient(350px circle at var(--mx,50%) var(--my,50%),rgba(225,37,27,.16),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
-    .service-card:hover:before{opacity:1}
-    .service-card:hover{transform:translateY(-5px);border-color:#e1251b;box-shadow:0 18px 38px rgba(15,23,42,.12)}
-    .shine{position:relative;overflow:hidden}
-    .shine:after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transform:skewX(-20deg);animation:shine 4.5s infinite}
-    @keyframes shine{0%,70%{left:-120%}100%{left:160%}}
-    .gradient-text{background:linear-gradient(90deg,#fff,#ffb6a8);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .glass-overlay{position:fixed;inset:0;z-index:999;pointer-events:none;display:none;overflow:hidden}
-    .glass-overlay.active{display:block;pointer-events:auto}
-    .shard{position:absolute;background:linear-gradient(135deg,rgba(255,255,255,.5),rgba(186,230,253,.2));border:1px solid rgba(255,255,255,.65);box-shadow:0 8px 22px #0f172a44;animation:shardFall 1s cubic-bezier(.22,1,.36,1) forwards}
-    @keyframes shardFall{0%{opacity:1;transform:translate(0,0) rotate(0)}25%{opacity:1;transform:translate(var(--jx),var(--jy)) rotate(var(--r1))}100%{opacity:0;transform:translate(var(--fx),115vh) rotate(var(--r2))}}
-    .section-wrap{position:relative;z-index:2}
+    :root {
+      --red: #e1251b;
+      --navy: #101827;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0;
+      background: linear-gradient(90deg, #e1251b, #ff9b54, #e1251b);
+      z-index: 1000;
+    }
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(85px);
+      opacity: .35;
+      animation: floatBlob 18s ease-in-out infinite alternate;
+    }
+    .blob.one {
+      width: 380px;
+      height: 380px;
+      background: #0d9488;
+      top: 10%;
+      left: -100px;
+    }
+    .blob.two {
+      width: 420px;
+      height: 420px;
+      background: #e1251b;
+      bottom: 5%;
+      right: -120px;
+      animation-delay: -6s;
+    }
+    @keyframes floatBlob {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(45px, -35px) scale(1.08); }
+      100% { transform: translate(-30px, 40px) scale(.95); }
+    }
+    #siteParticleCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .hero {
+      background: linear-gradient(105deg, rgba(10, 17, 31, .94), rgba(10, 17, 31, .72)), url('indore-ambulance-bg.jpg') center/cover no-repeat;
+      position: relative;
+      overflow: hidden;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .75s cubic-bezier(.22, 1, .36, 1), transform .75s cubic-bezier(.22, 1, .36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      transition: transform .35s, border-color .3s, box-shadow .35s;
+      will-change: transform;
+      cursor: pointer;
+    }
+    .service-card:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(350px circle at var(--mx, 50%) var(--my, 50%), rgba(225, 37, 27, .16), transparent 65%);
+      opacity: 0;
+      transition: opacity .3s;
+      pointer-events: none;
+    }
+    .service-card:hover:before {
+      opacity: 1;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: #e1251b;
+      box-shadow: 0 18px 38px rgba(15, 23, 42, .12);
+    }
+    .shine {
+      position: relative;
+      overflow: hidden;
+    }
+    .shine:after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .3), transparent);
+      transform: skewX(-20deg);
+      animation: shine 4.5s infinite;
+    }
+    @keyframes shine {
+      0%, 70% { left: -120%; }
+      100% { left: 160%; }
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #fff, #ffb6a8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .faq-answer {
+      display: none;
+    }
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+    .faq-icon {
+      transition: transform .2s;
+    }
+    .glass-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      pointer-events: none;
+      display: none;
+      overflow: hidden;
+    }
+    .glass-overlay.active {
+      display: block;
+      pointer-events: auto;
+    }
+    .shard {
+      position: absolute;
+      background: linear-gradient(135deg, rgba(255, 255, 255, .5), rgba(186, 230, 253, .2));
+      border: 1px solid rgba(255, 255, 255, .65);
+      box-shadow: 0 8px 22px #0f172a44;
+      animation: shardFall 1s cubic-bezier(.22, 1, .36, 1) forwards;
+    }
+    @keyframes shardFall {
+      0% { opacity: 1; transform: translate(0, 0) rotate(0); }
+      25% { opacity: 1; transform: translate(var(--jx), var(--jy)) rotate(var(--r1)); }
+      100% { opacity: 0; transform: translate(var(--fx), 115vh) rotate(var(--r2)); }
+    }
+    .section-wrap {
+      position: relative;
+      z-index: 2;
+    }
+    #serviceModal.open {
+      display: flex;
+      animation: modalFadeIn .22s ease-out forwards;
+    }
+    #serviceModal.open .modal-panel {
+      animation: modalSlideUp .28s cubic-bezier(.22, 1, .36, 1) forwards;
+    }
+    @keyframes modalFadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes modalSlideUp {
+      from { opacity: 0; transform: translateY(24px) scale(.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *:before, *:after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Pawanputra Health Hub",
+    "url": "https://pawanputrahealthhub.in/indore.html",
+    "telephone": "+91-7898585434",
+    "areaServed": { "@type": "City", "name": "Indore" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Vijay Nagar",
+      "addressLocality": "Indore",
+      "addressRegion": "Madhya Pradesh",
+      "addressCountry": "IN"
+    },
+    "description": "Pawanputra Ambulance service, medical equipment rental, home healthcare support, dead body freezer box on rent and hearse van assistance in Indore.",
+    "availableLanguage": ["English", "Hindi"]
+  }
+  </script>
 </head>
 <body class="bg-brand-ice text-slate-900 antialiased overflow-x-hidden pb-20 lg:pb-0">
+  <!-- Scroll progress bar -->
   <div id="scrollProgress"></div>
-  <div class="ambient-bg" aria-hidden="true"><div class="blob one"></div><div class="blob two"></div></div>
-  <canvas id="siteParticleCanvas" aria-hidden="true"></canvas>
 
-  <div class="relative z-50 bg-slate-100/95 border-b border-slate-200 text-center px-3 py-2 text-[11px] sm:text-xs font-bold">
-    <span class="inline-block w-2 h-2 rounded-full bg-red-600 animate-pulse mr-1"></span>
-    24×7 AMBULANCE & EMERGENCY SUPPORT IN INDORE
-    <span class="text-slate-400 mx-2">|</span><a class="text-red-700" href="tel:+917898585434">Call +91 7898585434</a>
+  <!-- Ambient floating background blobs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
   </div>
 
+  <!-- Connected particle canvas -->
+  <canvas id="siteParticleCanvas" aria-hidden="true"></canvas>
+
+  <!-- Top announcement bar (Indore) -->
+  <div class="relative z-50 bg-slate-100/95 border-b border-slate-200 text-center px-3 py-2 text-[11px] sm:text-xs font-bold">
+    <span class="inline-block w-2 h-2 rounded-full bg-red-600 animate-pulse mr-1"></span>
+    24×7 AMBULANCE &amp; EMERGENCY SUPPORT IN INDORE
+    <span class="text-slate-400 mx-2">|</span>
+    <a class="text-red-700 hover:underline" href="tel:+917898585434">Call +91 7898585434</a>
+  </div>
+
+  <!-- Sticky Header -->
   <header id="header" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="h-16 sm:h-20 flex items-center justify-between gap-3">
-        <a href="indore.html" class="flex items-center gap-2 shrink-0">
+        <a href="#home" class="flex items-center gap-2 shrink-0">
           <img src="pawan putra.png.png" alt="Pawanputra Health Hub logo" class="h-10 sm:h-12 w-auto max-w-[125px] object-contain" onerror="this.style.display='none';document.getElementById('logoFallback').classList.remove('hidden')">
-          <span id="logoFallback" class="hidden rounded-lg bg-red-600 text-white font-bold p-2">P</span>
-          <span class="font-display font-bold text-slate-900 text-sm sm:text-xl"><span class="text-red-600">HEALTH HUB</span></span>
+          <span id="logoFallback" class="hidden rounded-lg bg-red-600 text-white font-bold px-2.5 py-1.5 text-sm">P</span>
+          <span class="font-display font-bold text-slate-900 text-sm sm:text-xl">PAWANPUTRA <span class="text-red-600">HEALTH HUB</span></span>
         </a>
-        <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-700">
-          <a href="indore.html" class="text-red-600">Home</a>
-          <a href="ambulance-service-indore.html" class="hover:text-red-600">Ambulance</a>
-          <a href="home-healthcare-indore.html" class="hover:text-red-600">Home Care</a>
-          <a href="medical-equipment-rent-indore.html" class="hover:text-red-600">Equipment</a>
-          <a href="freezer-box-indore.html" class="hover:text-red-600">Freezer Box</a>
-          <a href="hearse-van-indore.html" class="hover:text-red-600">Hearse Van</a>
-          <a href="patient-shifting-indore.html" class="hover:text-red-600">Shifting</a>
+        <nav class="hidden lg:flex items-center gap-5 xl:gap-6 text-sm font-semibold text-slate-700">
+          <a href="#home" class="hover:text-red-600 transition-colors">Home</a>
+          <a href="#services" class="hover:text-red-600 transition-colors">Services</a>
+          <a href="#equipment" class="hover:text-red-600 transition-colors">Equipment</a>
+          <a href="#areas" class="hover:text-red-600 transition-colors">Areas</a>
+          <a href="#location" class="hover:text-red-600 transition-colors">Office Map</a>
+          <a href="#faq" class="hover:text-red-600 transition-colors">FAQs</a>
+          <a href="#contact" class="hover:text-red-600 transition-colors">Contact</a>
         </nav>
         <div class="flex items-center gap-2">
-          <a href="tel:+917898585434" class="shine rounded-lg bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-sm px-3 sm:px-4 py-2.5">Call Now</a>
-          <button id="menuBtn" class="lg:hidden border rounded-lg p-2" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+          <a href="tel:+917898585434" class="shine rounded-lg bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-sm px-3 sm:px-4 py-2.5 transition-colors">Call Now</a>
+          <button id="menuBtn" class="lg:hidden border border-slate-300 rounded-lg p-2 text-slate-700 hover:bg-slate-50" aria-label="Open menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
         </div>
       </div>
-      <nav id="mobileMenu" class="hidden lg:hidden border-t py-3 space-y-1 text-sm font-semibold">
-        <a class="mobile-link block p-2" href="indore.html">Home</a>
-        <a class="mobile-link block p-2" href="ambulance-service-indore.html">24x7 Ambulance Service</a>
-        <a class="mobile-link block p-2" href="home-healthcare-indore.html">Home Healthcare Support</a>
-        <a class="mobile-link block p-2" href="medical-equipment-rent-indore.html">Medical Equipment on Rent</a>
-        <a class="mobile-link block p-2" href="freezer-box-indore.html">Dead Body Freezer Box</a>
-        <a class="mobile-link block p-2" href="hearse-van-indore.html">Hearse Van & Shav Vahini</a>
-        <a class="mobile-link block p-2" href="patient-shifting-indore.html">Patient Shifting & Hospital Support</a>
+      <!-- Mobile Navigation -->
+      <nav id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 py-3 space-y-1 text-sm font-semibold">
+        <a class="mobile-link block p-2.5 rounded-lg hover:bg-slate-50" href="#home">Home</a>
+        <a class="mobile-link block p-2.5 rounded-lg hover:bg-slate-50" href="#services">Services</a>
+        <a class="mobile-link block p-2.5 rounded-lg hover:bg-slate-50" href="#equipment">Equipment</a>
+        <a class="mobile-link block p-2.5 rounded-lg hover:bg-slate-50" href="#areas">Service Areas</a>
+        <a class="mobile-link block p-2.5 rounded-lg hover:bg-slate-50" href="#location">Office Map</a>
+        <a class="mobile-link block p-2.5 rounded-lg hover:bg-slate-50" href="#faq">FAQs</a>
+        <a class="mobile-link block p-2.5 rounded-lg hover:bg-slate-50" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero text-white py-20 sm:py-28 section-wrap">
+    <!-- Hero Section -->
+    <section id="home" class="hero text-white py-20 sm:py-28 section-wrap">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="max-w-3xl">
-          <div class="reveal inline-flex items-center gap-2 rounded-full border border-red-300/40 bg-red-500/20 px-4 py-2 text-xs font-bold tracking-wider uppercase text-red-100"><span class="w-2 h-2 rounded-full bg-red-400 animate-pulse"></span> Indore • 24×7 Care & Support</div>
-          <h1 class="reveal font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mt-6">Ambulance Service & Medical Equipment on Rent in <span class="gradient-text">Indore</span></h1>
-          <p class="reveal text-slate-200 text-base sm:text-lg leading-relaxed mt-5 max-w-2xl">Click any service card below to open its dedicated page with full details, booking form, and instant WhatsApp support.</p>
+          <div class="reveal inline-flex items-center gap-2 rounded-full border border-red-300/40 bg-red-500/20 px-4 py-2 text-xs font-bold tracking-wider uppercase text-red-100">
+            <span class="w-2 h-2 rounded-full bg-red-400 animate-pulse"></span>
+            Indore • 24×7 Care &amp; Support
+          </div>
+          <h1 class="reveal font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mt-6">
+            Ambulance Service &amp; Medical Equipment on Rent in <span class="gradient-text">Indore</span>
+          </h1>
+          <p class="reveal text-slate-200 text-base sm:text-lg leading-relaxed mt-5 max-w-2xl">
+            One point of contact for Pawanputra Ambulance assistance, patient transport, home healthcare equipment, oxygen support, dead body freezer box on rent and dignified family assistance in Indore.
+          </p>
           <div class="reveal flex flex-col sm:flex-row gap-3 mt-8">
-            <a href="ambulance-service-indore.html" class="shine inline-flex justify-center items-center rounded-xl bg-red-600 hover:bg-red-700 px-6 py-4 font-bold shadow-lg">Open Ambulance Page →</a>
-            <a href="medical-equipment-rent-indore.html" class="inline-flex justify-center items-center rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 px-6 py-4 font-bold">Equipment Rental Page →</a>
+            <a href="tel:+917898585434" class="shine inline-flex justify-center items-center rounded-xl bg-red-600 hover:bg-red-700 px-6 py-4 font-bold shadow-lg transition-colors">
+              Emergency Call: 7898585434
+            </a>
+            <a href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20service%20in%20Indore." target="_blank" rel="noopener" class="inline-flex justify-center items-center rounded-xl bg-wa hover:bg-green-700 px-6 py-4 font-bold shadow-lg transition-colors">
+              WhatsApp Enquiry
+            </a>
+          </div>
+          <div class="reveal mt-8 flex flex-wrap gap-3 text-xs font-semibold text-slate-200">
+            <span class="rounded-full bg-white/10 border border-white/20 px-3 py-2">Pawanputra Ambulance</span>
+            <span class="rounded-full bg-white/10 border border-white/20 px-3 py-2">Home Equipment Rental</span>
+            <span class="rounded-full bg-white/10 border border-white/20 px-3 py-2">Freezer Box &amp; Family Support</span>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Trust Bar -->
+    <section class="section-wrap bg-white py-8 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-5 text-center">
+        <div class="reveal">
+          <div class="text-2xl font-extrabold text-red-600">24×7</div>
+          <div class="text-xs text-slate-600 mt-1">Enquiry &amp; Emergency Support</div>
+        </div>
+        <div class="reveal">
+          <div class="text-2xl font-extrabold text-red-600">Home</div>
+          <div class="text-xs text-slate-600 mt-1">Equipment Delivery Enquiry</div>
+        </div>
+        <div class="reveal">
+          <div class="text-2xl font-extrabold text-red-600">Indore</div>
+          <div class="text-xs text-slate-600 mt-1">Local Service Focus</div>
+        </div>
+        <div class="reveal">
+          <div class="text-2xl font-extrabold text-red-600">Call / WA</div>
+          <div class="text-xs text-slate-600 mt-1">Easy Booking Enquiry</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section ("Our Services in Indore") -->
     <section id="services" class="section-wrap py-16 sm:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="reveal max-w-3xl mb-10">
-          <span class="text-xs font-extrabold tracking-widest uppercase text-red-600">Dedicated Service Pages</span>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Healthcare, Ambulance & Family Support Services</h2>
+          <span class="text-xs font-extrabold tracking-widest uppercase text-red-600">Our Services in Indore</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Healthcare, Ambulance &amp; Family Support Services</h2>
+          <p class="text-slate-600 mt-3">Click any service card to choose <strong>Call for Booking</strong> or <strong>View Service</strong>. Confirm current availability, delivery time and charges with our Indore team.</p>
         </div>
 
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <a href="ambulance-service-indore.html" class="reveal service-card block rounded-2xl border border-slate-200 bg-white p-6">
-            <div class="text-3xl">🚑</div>
-            <div class="text-xs font-bold text-red-600 mt-4">01 • EMERGENCY TRANSPORT</div>
-            <h3 class="font-display text-xl font-bold mt-2">24x7 Ambulance Service in Indore</h3>
-            <p class="text-sm text-slate-600 mt-3">7 vehicles, ICU/Ventilator, Dead Body Shifting & All-India, Nepal, Bhutan routes.</p>
-            <span class="inline-block mt-5 font-bold text-red-600">Open Service Page →</span>
-          </a>
+          <!-- Service 01 -->
+          <article class="reveal service-card rounded-2xl border border-slate-200 bg-white p-6 flex flex-col justify-between" data-service-id="ambulance" tabindex="0" role="button" aria-label="Options for Pawanputra Ambulance Service in Indore">
+            <div>
+              <div class="text-3xl">🚑</div>
+              <div class="text-xs font-bold text-red-600 mt-4">01 • EMERGENCY TRANSPORT</div>
+              <h3 class="font-display text-xl font-bold mt-2">Pawanputra Ambulance Service in Indore</h3>
+              <p class="text-sm text-slate-600 mt-3">24×7 ambulance booking assistance for emergency hospital transfers, patient shifting, planned appointments and intercity patient transport.</p>
+              <ul class="text-sm text-slate-700 mt-4 space-y-2">
+                <li>• ICU / Critical Care Ambulance enquiry</li>
+                <li>• Ventilator &amp; oxygen ambulance enquiry</li>
+                <li>• BLS / ALS ambulance options</li>
+                <li>• Hospital-to-hospital transfer</li>
+                <li>• Intercity patient transfer</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 space-y-3">
+              <button type="button" class="open-service-btn font-bold text-slate-700 hover:text-red-600 text-xs inline-flex items-center gap-1 transition-colors">View Full Details →</button>
+              <div class="grid grid-cols-2 gap-2">
+                <a class="inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="tel:+917898585434" onclick="event.stopPropagation()">Call for Booking</a>
+                <a class="inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20want%20to%20book%20Pawanputra%20Ambulance%20Service%20in%20Indore." target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp Inquiry</a>
+              </div>
+            </div>
+          </article>
 
-          <a href="home-healthcare-indore.html" class="reveal service-card block rounded-2xl border border-slate-200 bg-white p-6">
-            <div class="text-3xl">🏠</div>
-            <div class="text-xs font-bold text-red-600 mt-4">02 • HOME CARE</div>
-            <h3 class="font-display text-xl font-bold mt-2">Home Healthcare Support</h3>
-            <p class="text-sm text-slate-600 mt-3">Attendant support, elderly care, post-hospital recovery & home equipment setup.</p>
-            <span class="inline-block mt-5 font-bold text-red-600">Open Service Page →</span>
-          </a>
+          <!-- Service 02 -->
+          <article class="reveal service-card rounded-2xl border border-slate-200 bg-white p-6 flex flex-col justify-between" data-service-id="homecare" tabindex="0" role="button" aria-label="Options for Pawanputra Home Healthcare Support in Indore">
+            <div>
+              <div class="text-3xl">🏠</div>
+              <div class="text-xs font-bold text-red-600 mt-4">02 • HOME CARE</div>
+              <h3 class="font-display text-xl font-bold mt-2">Pawanputra Home Healthcare Support in Indore</h3>
+              <p class="text-sm text-slate-600 mt-3">Support for families arranging patient care at home after hospital discharge or during recovery in Indore.</p>
+              <ul class="text-sm text-slate-700 mt-4 space-y-2">
+                <li>• Patient care and attendant enquiry</li>
+                <li>• Elderly care assistance enquiry</li>
+                <li>• Post-hospital recovery support</li>
+                <li>• Home medical equipment setup</li>
+                <li>• Care requirement coordination</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 space-y-3">
+              <button type="button" class="open-service-btn font-bold text-slate-700 hover:text-red-600 text-xs inline-flex items-center gap-1 transition-colors">View Full Details →</button>
+              <div class="grid grid-cols-2 gap-2">
+                <a class="inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="tel:+917898585434" onclick="event.stopPropagation()">Call for Booking</a>
+                <a class="inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20Pawanputra%20Home%20Healthcare%20Support%20in%20Indore." target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp Inquiry</a>
+              </div>
+            </div>
+          </article>
 
-          <a href="medical-equipment-rent-indore.html" class="reveal service-card block rounded-2xl border border-slate-200 bg-white p-6">
-            <div class="text-3xl">🛏️</div>
-            <div class="text-xs font-bold text-red-600 mt-4">03 • EQUIPMENT RENTAL</div>
-            <h3 class="font-display text-xl font-bold mt-2">Medical Equipment on Rent</h3>
-            <p class="text-sm text-slate-600 mt-3">Hospital beds, oxygen concentrators, cylinders, BiPAP/CPAP, monitors & wheelchairs.</p>
-            <span class="inline-block mt-5 font-bold text-red-600">Open Service Page →</span>
-          </a>
+          <!-- Service 03 -->
+          <article class="reveal service-card rounded-2xl border border-slate-200 bg-white p-6 flex flex-col justify-between" data-service-id="equipment" tabindex="0" role="button" aria-label="Options for Pawanputra Medical Equipment on Rent in Indore">
+            <div>
+              <div class="text-3xl">🛏️</div>
+              <div class="text-xs font-bold text-red-600 mt-4">03 • EQUIPMENT RENTAL</div>
+              <h3 class="font-display text-xl font-bold mt-2">Pawanputra Medical Equipment on Rent in Indore</h3>
+              <p class="text-sm text-slate-600 mt-3">Hospital-use and home-care equipment rental enquiries for patients who need reliable medical support at home.</p>
+              <ul class="text-sm text-slate-700 mt-4 space-y-2">
+                <li>• Hospital / ICU patient beds</li>
+                <li>• Oxygen concentrators &amp; cylinders</li>
+                <li>• BiPAP / CPAP machines</li>
+                <li>• Suction machines &amp; monitors</li>
+                <li>• Wheelchairs, walkers &amp; accessories</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 space-y-3">
+              <button type="button" class="open-service-btn font-bold text-slate-700 hover:text-red-600 text-xs inline-flex items-center gap-1 transition-colors">View Full Details →</button>
+              <div class="grid grid-cols-2 gap-2">
+                <a class="inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="tel:+917898585434" onclick="event.stopPropagation()">Call for Booking</a>
+                <a class="inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20Pawanputra%20Medical%20Equipment%20on%20Rent%20in%20Indore." target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp Inquiry</a>
+              </div>
+            </div>
+          </article>
 
-          <a href="freezer-box-indore.html" class="reveal service-card block rounded-2xl border border-slate-200 bg-white p-6">
-            <div class="text-3xl">❄️</div>
-            <div class="text-xs font-bold text-red-600 mt-4">04 • MORTUARY SUPPORT</div>
-            <h3 class="font-display text-xl font-bold mt-2">Dead Body Freezer Box in Indore</h3>
-            <p class="text-sm text-slate-600 mt-3">0°C to -5°C freezer box booking for home or hospital placement & pickup.</p>
-            <span class="inline-block mt-5 font-bold text-red-600">Open Service Page →</span>
-          </a>
+          <!-- Service 04 -->
+          <article class="reveal service-card rounded-2xl border border-slate-200 bg-white p-6 flex flex-col justify-between" data-service-id="freezer" tabindex="0" role="button" aria-label="Options for Pawanputra Dead Body Freezer Box on Rent in Indore">
+            <div>
+              <div class="text-3xl">❄️</div>
+              <div class="text-xs font-bold text-red-600 mt-4">04 • MORTUARY SUPPORT</div>
+              <h3 class="font-display text-xl font-bold mt-2">Pawanputra Dead Body Freezer Box on Rent in Indore</h3>
+              <p class="text-sm text-slate-600 mt-3">Mortuary freezer box availability enquiry for respectful temporary preservation at home or hospital, subject to confirmation.</p>
+              <ul class="text-sm text-slate-700 mt-4 space-y-2">
+                <li>• Dead body freezer box booking</li>
+                <li>• Home / hospital placement enquiry</li>
+                <li>• Pickup and return coordination</li>
+                <li>• Availability and duration confirmation</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 space-y-3">
+              <button type="button" class="open-service-btn font-bold text-slate-700 hover:text-red-600 text-xs inline-flex items-center gap-1 transition-colors">View Full Details →</button>
+              <div class="grid grid-cols-2 gap-2">
+                <a class="inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="tel:+917898585434" onclick="event.stopPropagation()">Call for Booking</a>
+                <a class="inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20Pawanputra%20Dead%20Body%20Freezer%20Box%20on%20Rent%20in%20Indore." target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp Inquiry</a>
+              </div>
+            </div>
+          </article>
 
-          <a href="hearse-van-indore.html" class="reveal service-card block rounded-2xl border border-slate-200 bg-white p-6">
-            <div class="text-3xl">🕊️</div>
-            <div class="text-xs font-bold text-red-600 mt-4">05 • FAMILY ASSISTANCE</div>
-            <h3 class="font-display text-xl font-bold mt-2">Hearse Van & Shav Vahini</h3>
-            <p class="text-sm text-slate-600 mt-3">Local & outstation hearse van / shav vahini booking and Antim Sanskar coordination.</p>
-            <span class="inline-block mt-5 font-bold text-red-600">Open Service Page →</span>
-          </a>
+          <!-- Service 05 -->
+          <article class="reveal service-card rounded-2xl border border-slate-200 bg-white p-6 flex flex-col justify-between" data-service-id="hearse" tabindex="0" role="button" aria-label="Options for Pawanputra Hearse Van and Shav Vahini in Indore">
+            <div>
+              <div class="text-3xl">🕊️</div>
+              <div class="text-xs font-bold text-red-600 mt-4">05 • FAMILY ASSISTANCE</div>
+              <h3 class="font-display text-xl font-bold mt-2">Pawanputra Hearse Van &amp; Shav Vahini in Indore</h3>
+              <p class="text-sm text-slate-600 mt-3">Hearse van / dead body transport booking assistance and respectful coordination for families in Indore.</p>
+              <ul class="text-sm text-slate-700 mt-4 space-y-2">
+                <li>• Hearse van / shav vahini enquiry</li>
+                <li>• Local and outstation transport enquiry</li>
+                <li>• Pickup and destination coordination</li>
+                <li>• Antim Sanskar assistance enquiry</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 space-y-3">
+              <button type="button" class="open-service-btn font-bold text-slate-700 hover:text-red-600 text-xs inline-flex items-center gap-1 transition-colors">View Full Details →</button>
+              <div class="grid grid-cols-2 gap-2">
+                <a class="inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="tel:+917898585434" onclick="event.stopPropagation()">Call for Booking</a>
+                <a class="inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20Pawanputra%20Hearse%20Van%20and%20Shav%20Vahini%20in%20Indore." target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp Inquiry</a>
+              </div>
+            </div>
+          </article>
 
-          <a href="patient-shifting-indore.html" class="reveal service-card block rounded-2xl border border-slate-200 bg-white p-6">
-            <div class="text-3xl">🩺</div>
-            <div class="text-xs font-bold text-red-600 mt-4">06 • PATIENT SUPPORT</div>
-            <h3 class="font-display text-xl font-bold mt-2">Patient Shifting & Hospital Support</h3>
-            <p class="text-sm text-slate-600 mt-3">Bed-to-ambulance transfer, hospital discharge transport & mobility support.</p>
-            <span class="inline-block mt-5 font-bold text-red-600">Open Service Page →</span>
-          </a>
+          <!-- Service 06 -->
+          <article class="reveal service-card rounded-2xl border border-slate-200 bg-white p-6 flex flex-col justify-between" data-service-id="shifting" tabindex="0" role="button" aria-label="Options for Pawanputra Patient Shifting and Hospital Support in Indore">
+            <div>
+              <div class="text-3xl">🩺</div>
+              <div class="text-xs font-bold text-red-600 mt-4">06 • PATIENT SUPPORT</div>
+              <h3 class="font-display text-xl font-bold mt-2">Pawanputra Patient Shifting &amp; Hospital Support in Indore</h3>
+              <p class="text-sm text-slate-600 mt-3">Coordination for safe patient movement and equipment requirements when shifting between home and hospital.</p>
+              <ul class="text-sm text-slate-700 mt-4 space-y-2">
+                <li>• Bed-to-ambulance transfer enquiry</li>
+                <li>• Hospital discharge transport</li>
+                <li>• Patient mobility equipment</li>
+                <li>• Equipment delivery coordination</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 space-y-3">
+              <button type="button" class="open-service-btn font-bold text-slate-700 hover:text-red-600 text-xs inline-flex items-center gap-1 transition-colors">View Full Details →</button>
+              <div class="grid grid-cols-2 gap-2">
+                <a class="inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="tel:+917898585434" onclick="event.stopPropagation()">Call for Booking</a>
+                <a class="inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-xs px-3 py-2.5 text-center transition-colors shadow-sm" href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20Pawanputra%20Patient%20Shifting%20and%20Hospital%20Support%20in%20Indore." target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp Inquiry</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medical Equipment Rental Section -->
+    <section id="equipment" class="section-wrap bg-white py-16 sm:py-20 border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-3xl mb-10">
+          <span class="text-xs font-extrabold tracking-widest uppercase text-red-600">Medical Equipment Rental</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Medical &amp; Hospital Equipment on Rent in Indore</h2>
+          <p class="text-slate-600 mt-3">Ask about equipment availability, rental period, deposit, delivery and installation. Equipment should be selected and used as advised by the treating clinician.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Oxygen &amp; Respiratory Care</h3>
+            <p class="text-sm text-slate-600 mt-2">Oxygen concentrator (5L / 10L), oxygen cylinder, BiPAP machine, CPAP machine, ventilator enquiry, nebulizer, pulse oximeter, oxygen flowmeter, humidifier bottle, masks and nasal cannula.</p>
+          </div>
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Hospital &amp; Patient Beds</h3>
+            <p class="text-sm text-slate-600 mt-2">Manual hospital bed, semi-Fowler bed, Fowler bed, electric hospital bed, ICU bed enquiry, adjustable patient bed, bedside rails, mattress and patient bed accessories.</p>
+          </div>
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Mobility &amp; Patient Transfer</h3>
+            <p class="text-sm text-slate-600 mt-2">Wheelchair, commode wheelchair, walker, walking stick, patient stretcher, transfer support and mobility aids.</p>
+          </div>
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Monitoring &amp; Diagnostic Support</h3>
+            <p class="text-sm text-slate-600 mt-2">Patient monitor, multipara monitor, ECG monitor enquiry, BP monitor, pulse oximeter and temperature monitoring devices.</p>
+          </div>
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Nursing &amp; Respiratory Accessories</h3>
+            <p class="text-sm text-slate-600 mt-2">Suction machine, nebulizer machine, suction jars and tubing, oxygen masks, cannulas and related patient-care accessories.</p>
+          </div>
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Recovery &amp; Bedside Care</h3>
+            <p class="text-sm text-slate-600 mt-2">Air mattress, anti-bedsore mattress, alternating pressure mattress, recliner patient chair and other home-care equipment enquiries.</p>
+          </div>
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Infusion &amp; Critical Care Equipment</h3>
+            <p class="text-sm text-slate-600 mt-2">Syringe pump, infusion pump, DVT pump and other hospital-use equipment availability enquiry.</p>
+          </div>
+          <div class="reveal rounded-xl border border-slate-200 p-5 hover:border-red-200 transition-colors">
+            <h3 class="font-bold">Additional Hospital Equipment</h3>
+            <p class="text-sm text-slate-600 mt-2">Other hospital and home healthcare equipment can be enquired about. Share the equipment name or prescription for availability confirmation.</p>
+          </div>
+          <div class="reveal rounded-xl border border-red-200 bg-red-50 p-5">
+            <h3 class="font-bold text-red-700">Need a specific machine?</h3>
+            <p class="text-sm text-slate-700 mt-2">Send the equipment name, required duration and delivery location on WhatsApp. Our team can confirm availability and charges.</p>
+            <a href="https://wa.me/917898585434?text=Please%20share%20availability%20and%20rent%20for%20medical%20equipment%20in%20Indore." target="_blank" rel="noopener" class="inline-block mt-3 font-bold text-red-700 hover:underline">Request Equipment →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section-wrap py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <span class="text-xs font-extrabold tracking-widest uppercase text-red-600">How It Works</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Simple Booking. Clear Communication.</h2>
+          <p class="text-slate-600 mt-3">Tell us what you need and where you need it in Indore. We will confirm service availability and the next steps.</p>
+        </div>
+        <div class="space-y-4">
+          <div class="reveal flex gap-4 bg-white rounded-xl p-5 border border-slate-200">
+            <span class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold shrink-0">1</span>
+            <div>
+              <h3 class="font-bold">Call or WhatsApp</h3>
+              <p class="text-sm text-slate-600 mt-1">Share your service or equipment requirement on 7898585434.</p>
+            </div>
+          </div>
+          <div class="reveal flex gap-4 bg-white rounded-xl p-5 border border-slate-200">
+            <span class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold shrink-0">2</span>
+            <div>
+              <h3 class="font-bold">Confirm Details</h3>
+              <p class="text-sm text-slate-600 mt-1">Confirm location, timing, equipment model and availability.</p>
+            </div>
+          </div>
+          <div class="reveal flex gap-4 bg-white rounded-xl p-5 border border-slate-200">
+            <span class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold shrink-0">3</span>
+            <div>
+              <h3 class="font-bold">Understand Charges</h3>
+              <p class="text-sm text-slate-600 mt-1">Ask about rent, deposit, transport and other applicable charges before booking.</p>
+            </div>
+          </div>
+          <div class="reveal flex gap-4 bg-white rounded-xl p-5 border border-slate-200">
+            <span class="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center font-bold shrink-0">4</span>
+            <div>
+              <h3 class="font-bold">Service Coordination</h3>
+              <p class="text-sm text-slate-600 mt-1">Next steps are coordinated after availability and booking confirmation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indore Service Areas Section -->
+    <section id="areas" class="section-wrap bg-slate-950 text-white py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-3xl">
+          <span class="text-xs font-extrabold tracking-widest uppercase text-red-300">Service Locations</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Ambulance &amp; Healthcare Service Enquiry Across Indore</h2>
+          <p class="text-slate-300 mt-3">Contact us with your exact pickup or delivery location. Coverage and response time are confirmed on call.</p>
+        </div>
+        <div class="reveal grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mt-8 text-sm">
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Vijay Nagar</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Palasia</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">AB Road</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">MG Road</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Bhawarkua</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Rajwada</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Geeta Bhawan</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Annapurna</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Sudama Nagar</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Rau</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">MR 10</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Nipania</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Scheme 54</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Scheme 78</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">Mahalakshmi Nagar</span>
+          <span class="rounded-lg border border-white/15 bg-white/5 p-3">All Indore areas — confirm by call</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indore Office Location & Google Map Section -->
+    <section id="location" class="section-wrap bg-white py-16 sm:py-20 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-3xl mb-10">
+          <span class="text-xs font-extrabold tracking-widest uppercase text-red-600">Indore Office Location</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Find Our Indore Office on Google Maps</h2>
+          <p class="text-slate-600 mt-3">Visit or coordinate directly with Pawanputra Health Hub Indore for emergency ambulance dispatch, equipment pickup, and family support services.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-5 gap-6 items-stretch">
+          <div class="reveal lg:col-span-2 rounded-2xl border border-slate-200 bg-brand-ice p-6 sm:p-8 flex flex-col justify-between">
+            <div class="space-y-6">
+              <div>
+                <div class="inline-flex items-center gap-2 rounded-full bg-red-100 text-red-700 px-3 py-1 text-xs font-bold mb-3">
+                  <span class="w-2 h-2 rounded-full bg-red-600 animate-pulse"></span>
+                  Open 24 Hours • 7 Days
+                </div>
+                <h3 class="font-display text-2xl font-bold text-slate-900">Pawanputra Health Hub — Indore</h3>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed">Vijay Nagar, Indore, Madhya Pradesh, India</p>
+                <p class="text-[11px] text-slate-500 mt-1 italic">(Update exact plot/shop landmark if needed.)</p>
+              </div>
+
+              <div class="space-y-4 text-sm border-t border-slate-200 pt-5">
+                <div class="flex items-start gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-red-600 text-white flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="font-bold text-slate-900">24×7 Helpline Number</div>
+                    <a href="tel:+917898585434" class="block font-semibold text-red-600 hover:underline mt-1">+91 7898585434</a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <div class="w-9 h-9 rounded-lg bg-slate-900 text-white flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="font-bold text-slate-900">Service Hours</div>
+                    <p class="text-slate-600 mt-0.5">24×7 Emergency Ambulance, Freezer Box &amp; Equipment Enquiry</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 mt-8">
+              <a href="https://www.google.com/maps/search/?api=1&query=Vijay+Nagar+Indore+Madhya+Pradesh" target="_blank" rel="noopener" class="shine flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm px-4 py-3.5 transition-colors text-center">
+                Get Directions
+              </a>
+              <a href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20please%20share%20your%20exact%20Indore%20office%20Google%20Map%20location." target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-sm px-4 py-3.5 transition-colors text-center">
+                Share Location
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal lg:col-span-3 rounded-2xl overflow-hidden border border-slate-200 shadow-sm min-h-[340px] sm:min-h-[420px] bg-slate-100">
+            <iframe
+              title="Pawanputra Health Hub Indore Office Location on Google Maps"
+              src="https://www.google.com/maps?q=Vijay+Nagar,+Indore,+Madhya+Pradesh,+India&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0; min-height: 360px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="w-full h-full block">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faq" class="section-wrap py-16 sm:py-20">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="reveal text-center mb-9">
+          <span class="text-xs font-extrabold tracking-widest uppercase text-red-600">FAQs</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Frequently Asked Questions</h2>
+          <p class="text-slate-600 mt-3">Quick answers about Pawanputra Ambulance booking and medical equipment rental in Indore.</p>
+        </div>
+        <div class="space-y-3">
+          <div class="faq-item reveal bg-white border border-slate-200 rounded-xl p-5">
+            <button type="button" class="faq-question flex w-full justify-between gap-4 text-left font-bold">Do you provide 24-hour ambulance service in Indore?<span class="faq-icon text-red-600 text-xl">+</span></button>
+            <p class="faq-answer text-sm text-slate-600 mt-3">You can call our 24×7 enquiry number 7898585434 for Pawanputra Ambulance requirements. Ambulance type, availability, pickup time and charges are confirmed on the call.</p>
+          </div>
+          <div class="faq-item reveal bg-white border border-slate-200 rounded-xl p-5">
+            <button type="button" class="faq-question flex w-full justify-between gap-4 text-left font-bold">Can I get an oxygen concentrator on rent in Indore?<span class="faq-icon text-red-600 text-xl">+</span></button>
+            <p class="faq-answer text-sm text-slate-600 mt-3">Contact us to check current availability, capacity, rent, deposit and delivery. Oxygen should be used only as prescribed by the treating clinician.</p>
+          </div>
+          <div class="faq-item reveal bg-white border border-slate-200 rounded-xl p-5">
+            <button type="button" class="faq-question flex w-full justify-between gap-4 text-left font-bold">Which hospital equipment can I enquire about on rent?<span class="faq-icon text-red-600 text-xl">+</span></button>
+            <p class="faq-answer text-sm text-slate-600 mt-3">You can enquire about patient beds, oxygen concentrators, oxygen cylinders, BiPAP, CPAP, wheelchairs, walkers, suction machines, patient monitors, nebulizers, air mattresses and other equipment.</p>
+          </div>
+          <div class="faq-item reveal bg-white border border-slate-200 rounded-xl p-5">
+            <button type="button" class="faq-question flex w-full justify-between gap-4 text-left font-bold">Do you provide home delivery and installation in Indore?<span class="faq-icon text-red-600 text-xl">+</span></button>
+            <p class="faq-answer text-sm text-slate-600 mt-3">Please share your Indore location and equipment requirement. Delivery, installation guidance and charges depend on the equipment and availability; confirm before booking.</p>
+          </div>
+          <div class="faq-item reveal bg-white border border-slate-200 rounded-xl p-5">
+            <button type="button" class="faq-question flex w-full justify-between gap-4 text-left font-bold">How can I book Pawanputra Dead Body Freezer Box on Rent in Indore?<span class="faq-icon text-red-600 text-xl">+</span></button>
+            <p class="faq-answer text-sm text-slate-600 mt-3">Call 7898585434 to enquire about freezer box availability, placement location, duration, transport and charges.</p>
+          </div>
+          <div class="faq-item reveal bg-white border border-slate-200 rounded-xl p-5">
+            <button type="button" class="faq-question flex w-full justify-between gap-4 text-left font-bold">Which areas of Indore do you cover?<span class="faq-icon text-red-600 text-xl">+</span></button>
+            <p class="faq-answer text-sm text-slate-600 mt-3">We coordinate across Vijay Nagar, Palasia, AB Road, MG Road, Bhawarkua, Rajwada, Geeta Bhawan, Annapurna, Sudama Nagar, Rau, MR 10, Nipania, Scheme 54, Scheme 78, Mahalakshmi Nagar and nearby areas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section id="contact" class="section-wrap py-16 sm:py-20 bg-white border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="reveal rounded-3xl bg-gradient-to-br from-slate-950 to-slate-800 text-white p-7 sm:p-12 text-center shadow-xl">
+          <span class="text-xs font-extrabold tracking-widest uppercase text-red-300">Contact Pawanputra Health Hub</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold mt-3">Need Ambulance or Medical Equipment in Indore?</h2>
+          <p class="text-slate-300 mt-4 max-w-2xl mx-auto">Call or WhatsApp our team with your requirement. Confirm availability, response time and charges before booking.</p>
+          <div class="flex flex-col sm:flex-row justify-center gap-3 mt-8">
+            <a href="tel:+917898585434" class="shine rounded-xl bg-red-600 hover:bg-red-700 px-7 py-4 font-bold transition-colors">Call 7898585434</a>
+            <a href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20assistance%20in%20Indore." target="_blank" rel="noopener" class="rounded-xl bg-wa hover:bg-green-700 px-7 py-4 font-bold transition-colors">WhatsApp Now</a>
+          </div>
+          <p class="text-xs text-slate-400 mt-6">Vijay Nagar, Indore, Madhya Pradesh, India</p>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="section-wrap bg-slate-950 text-slate-400 py-8 text-xs">
     <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4">
-      <div><div class="font-display font-bold text-white text-base">Pawanputra Health Hub</div><p class="mt-1">Indore, Madhya Pradesh | Helpline: +91 7898585434</p></div>
-      <div class="flex flex-wrap gap-4">
-        <a href="ambulance-service-indore.html" class="hover:text-white">Ambulance</a>
-        <a href="home-healthcare-indore.html" class="hover:text-white">Home Care</a>
-        <a href="medical-equipment-rent-indore.html" class="hover:text-white">Equipment</a>
-        <a href="freezer-box-indore.html" class="hover:text-white">Freezer Box</a>
-        <a href="hearse-van-indore.html" class="hover:text-white">Hearse Van</a>
-        <a href="patient-shifting-indore.html" class="hover:text-white">Shifting</a>
+      <div>
+        <div class="font-display font-bold text-white text-base">Pawanputra Health Hub</div>
+        <p class="mt-1">Pawanputra Ambulance • Home Healthcare • Medical Equipment • Dead Body Freezer Box</p>
+        <p class="mt-1">Indore, Madhya Pradesh | Helpline: +91 7898585434</p>
       </div>
+      <div class="flex flex-wrap gap-4 items-center">
+        <a href="#home" class="hover:text-white">Home</a>
+        <a href="#services" class="hover:text-white">Services</a>
+        <a href="#equipment" class="hover:text-white">Equipment</a>
+        <a href="#location" class="hover:text-white">Office Map</a>
+        <a href="#faq" class="hover:text-white">FAQs</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 mt-6 pt-5 border-t border-white/10">
+      © <span id="year"></span> Pawanputra Health Hub. All rights reserved.
     </div>
   </footer>
 
+  <!-- Mobile Sticky Bottom Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-50 lg:hidden bg-white/95 backdrop-blur border-t border-slate-200 p-2 flex gap-2 shadow-lg">
+    <a href="tel:+917898585434" class="flex-1 text-center rounded-lg bg-red-600 text-white font-bold text-xs py-3">Call Now</a>
+    <a href="https://wa.me/917898585434?text=Hello%20Pawanputra%20Health%20Hub%2C%20I%20need%20help%20in%20Indore." target="_blank" rel="noopener" class="flex-1 text-center rounded-lg bg-wa text-white font-bold text-xs py-3">WhatsApp</a>
+  </div>
+
+  <!-- Quick Action Popup (Call for Booking / View Service) -->
+  <div id="serviceChoiceModal" class="hidden fixed inset-0 z-[1002] bg-slate-950/70 backdrop-blur-sm items-end sm:items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="choiceModalTitle">
+    <div class="modal-panel bg-white w-full sm:max-w-sm rounded-2xl shadow-2xl overflow-hidden">
+      <div class="bg-slate-950 text-white px-5 py-4 flex items-start justify-between gap-3">
+        <div>
+          <div class="text-[10px] font-extrabold tracking-widest uppercase text-red-300">Quick Action</div>
+          <h3 id="choiceModalTitle" class="font-display text-lg font-bold mt-0.5 leading-snug"></h3>
+        </div>
+        <button id="closeChoiceBtn" type="button" class="rounded-lg bg-white/10 hover:bg-white/20 p-1.5 text-white transition-colors" aria-label="Close options">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-3">
+        <a href="tel:+917898585434" class="shine w-full inline-flex items-center justify-center gap-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm px-5 py-3.5 transition-colors shadow-sm">
+          Call for Booking
+        </a>
+        <button id="choiceViewServiceBtn" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-xl border-2 border-slate-900 bg-white hover:bg-slate-900 hover:text-white text-slate-900 font-bold text-sm px-5 py-3.5 transition-colors">
+          View Service
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Service Detail Modal -->
+  <div id="serviceModal" class="hidden fixed inset-0 z-[1001] bg-slate-950/70 backdrop-blur-sm items-end sm:items-center justify-center p-0 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel bg-white w-full sm:max-w-xl rounded-t-3xl sm:rounded-2xl shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="bg-slate-950 text-white p-6 flex items-start justify-between gap-4">
+        <div>
+          <div id="modalBadge" class="text-[11px] font-extrabold tracking-widest uppercase text-red-300"></div>
+          <h3 id="modalTitle" class="font-display text-xl sm:text-2xl font-bold mt-1"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" class="rounded-lg bg-white/10 hover:bg-white/20 p-2 text-white transition-colors" aria-label="Close service details">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-5">
+        <p id="modalDesc" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-900 mb-3">What's Included / Available Options</h4>
+          <ul id="modalList" class="space-y-2.5 text-sm text-slate-700"></ul>
+        </div>
+        <div class="rounded-xl bg-red-50 border border-red-100 p-4 text-xs text-slate-700 leading-relaxed">
+          <strong class="text-red-700">Indore Office Dispatch:</strong> Call or WhatsApp 7898585434 to confirm current availability, ETA, and transparent charges before booking.
+        </div>
+      </div>
+      <div class="p-5 bg-slate-50 border-t border-slate-200 flex flex-col sm:flex-row gap-3">
+        <a href="tel:+917898585434" class="shine flex-1 inline-flex items-center justify-center rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm px-5 py-3.5 transition-colors">
+          Call for Booking
+        </a>
+        <a id="modalWaBtn" href="https://wa.me/917898585434" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center rounded-xl bg-wa hover:bg-green-700 text-white font-bold text-sm px-5 py-3.5 transition-colors">
+          WhatsApp Inquiry
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Glass-shatter transition overlay -->
   <div id="glassOverlay" class="glass-overlay" aria-hidden="true"></div>
 
   <script>
-    const menuBtn=document.getElementById('menuBtn'),mobileMenu=document.getElementById('mobileMenu');
-    menuBtn.addEventListener('click',()=>{const hidden=mobileMenu.classList.toggle('hidden');menuBtn.setAttribute('aria-expanded',String(!hidden));});
+    const serviceData = {
+      ambulance: {
+        badge: '01 • Emergency Transport • Indore',
+        title: 'Pawanputra Ambulance Service in Indore',
+        desc: 'Fast, reliable 24×7 ambulance booking assistance across Indore and intercity routes for emergency hospital transfers, critical care shifting, and planned medical appointments.',
+        items: [
+          'ICU / Critical Care Ambulance with life-support setup enquiry',
+          'Ventilator & Oxygen Ambulance availability enquiry',
+          'Basic Life Support (BLS) & Advanced Life Support (ALS) options',
+          'Hospital-to-hospital & home-to-hospital transfers across Indore',
+          'Outstation / intercity patient transfer coordination'
+        ],
+        waText: 'Hello Pawanputra Health Hub, I need Pawanputra Ambulance Service in Indore. Please share availability and charges.'
+      },
+      homecare: {
+        badge: '02 • Home Care • Indore',
+        title: 'Pawanputra Home Healthcare Support in Indore',
+        desc: 'Compassionate home-care coordination for families managing patient recovery at home after hospital discharge or caring for elderly loved ones in Indore.',
+        items: [
+          'Patient care & trained attendant enquiry',
+          'Elderly care & daily assistance support',
+          'Post-hospital recovery care coordination',
+          'Complete home medical equipment setup guidance',
+          'Flexible care requirement planning as advised by clinicians'
+        ],
+        waText: 'Hello Pawanputra Health Hub, I need Pawanputra Home Healthcare Support in Indore.'
+      },
+      equipment: {
+        badge: '03 • Equipment Rental • Indore',
+        title: 'Pawanputra Medical Equipment on Rent in Indore',
+        desc: 'Clean, checked hospital-grade and home-care medical equipment available for rental across Indore with doorstep delivery and installation guidance.',
+        items: [
+          'Hospital beds: Manual, Semi-Fowler, Fowler & Electric ICU beds',
+          'Oxygen concentrators (5L / 10L) & oxygen cylinders',
+          'BiPAP & CPAP machines, nebulizers & suction machines',
+          'Multipara patient monitors & pulse oximeters',
+          'Wheelchairs, commode chairs, walkers & air mattresses'
+        ],
+        waText: 'Hello Pawanputra Health Hub, I need Pawanputra Medical Equipment on Rent in Indore. Please share rates and availability.'
+      },
+      freezer: {
+        badge: '04 • Mortuary Support • Indore',
+        title: 'Pawanputra Dead Body Freezer Box on Rent in Indore',
+        desc: 'Respectful, prompt dead body freezer box rental and placement assistance for temporary preservation at home or hospital in Indore.',
+        items: [
+          '24×7 dead body freezer box booking enquiry',
+          'Home or hospital placement and setup coordination',
+          'Flexible duration options with transparent charges',
+          'Pickup and return coordination across Indore areas'
+        ],
+        waText: 'Hello Pawanputra Health Hub, I need Pawanputra Dead Body Freezer Box on Rent in Indore.'
+      },
+      hearse: {
+        badge: '05 • Family Assistance • Indore',
+        title: 'Pawanputra Hearse Van & Shav Vahini in Indore',
+        desc: 'Dignified hearse van (shav vahini) transport and Antim Sanskar assistance coordination to support families during difficult times in Indore.',
+        items: [
+          'Hearse van / Shav Vahini booking assistance',
+          'Local Indore and outstation dead body transport enquiry',
+          'Hospital-to-home and cremation ground coordination',
+          'Antim Sanskar support & arrangement enquiry'
+        ],
+        waText: 'Hello Pawanputra Health Hub, I need Pawanputra Hearse Van & Shav Vahini in Indore.'
+      },
+      shifting: {
+        badge: '06 • Patient Support • Indore',
+        title: 'Pawanputra Patient Shifting & Hospital Support in Indore',
+        desc: 'End-to-end coordination for safe, comfortable patient movement and required equipment when shifting between home and hospitals in Indore.',
+        items: [
+          'Bed-to-ambulance safe patient transfer enquiry',
+          'Planned hospital discharge transport coordination',
+          'Wheelchair, stretcher & mobility aid support',
+          'Synchronized home medical equipment delivery'
+        ],
+        waText: 'Hello Pawanputra Health Hub, I need Pawanputra Patient Shifting & Hospital Support in Indore.'
+      }
+    };
 
-    const progress=document.getElementById('scrollProgress');
-    window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';},{passive:true});
+    const choiceModal = document.getElementById('serviceChoiceModal');
+    const choiceModalTitle = document.getElementById('choiceModalTitle');
+    const choiceViewServiceBtn = document.getElementById('choiceViewServiceBtn');
+    const closeChoiceBtn = document.getElementById('closeChoiceBtn');
 
-    const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}}),{threshold:.12});
-    document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+    const serviceModal = document.getElementById('serviceModal');
+    const modalBadge = document.getElementById('modalBadge');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalList = document.getElementById('modalList');
+    const modalWaBtn = document.getElementById('modalWaBtn');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    let activeServiceId = null;
 
-    document.querySelectorAll('.service-card').forEach(card=>{
-      card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;card.style.setProperty('--mx',x+'px');card.style.setProperty('--my',y+'px');});
+    function openChoiceModal(id) {
+      const data = serviceData[id];
+      if (!data) return;
+      activeServiceId = id;
+      choiceModalTitle.textContent = data.title;
+      choiceModal.classList.remove('hidden');
+      choiceModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeChoiceModal() {
+      choiceModal.classList.add('hidden');
+      choiceModal.classList.remove('flex');
+      if (!serviceModal.classList.contains('open')) document.body.style.overflow = '';
+    }
+
+    function openServiceModal(id) {
+      const data = serviceData[id];
+      if (!data) return;
+      modalBadge.textContent = data.badge;
+      modalTitle.textContent = data.title;
+      modalDesc.textContent = data.desc;
+      modalList.innerHTML = data.items
+        .map(item => `<li class="flex items-start gap-2.5"><span class="text-red-600 font-bold mt-0.5">✓</span><span>${item}</span></li>`)
+        .join('');
+      modalWaBtn.href = `https://wa.me/917898585434?text=${encodeURIComponent(data.waText)}`;
+      serviceModal.classList.remove('hidden');
+      serviceModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeServiceModal() {
+      serviceModal.classList.remove('open');
+      serviceModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.service-card').forEach(card => {
+      card.addEventListener('click', () => openChoiceModal(card.dataset.serviceId));
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openChoiceModal(card.dataset.serviceId);
+        }
+      });
     });
 
-    (function(){
-      const canvas=document.getElementById('siteParticleCanvas'),ctx=canvas.getContext('2d');let w=0,h=0,particles=[],raf;
-      function resize(){const dpr=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);particles=Array.from({length:w<640?28:55},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.48,vy:(Math.random()-.5)*.48,r:Math.random()*1.7+.7}));}
-      addEventListener('resize',resize);
-      function draw(){ctx.clearRect(0,0,w,h);for(const p of particles){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(225,37,27,.34)';ctx.fill();}raf=requestAnimationFrame(draw);}
-      resize();draw();
+    choiceViewServiceBtn.addEventListener('click', () => {
+      closeChoiceModal();
+      if (activeServiceId) openServiceModal(activeServiceId);
+    });
+    closeChoiceBtn.addEventListener('click', closeChoiceModal);
+    choiceModal.addEventListener('click', e => { if (e.target === choiceModal) closeChoiceModal(); });
+    closeModalBtn.addEventListener('click', closeServiceModal);
+    serviceModal.addEventListener('click', e => { if (e.target === serviceModal) closeServiceModal(); });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (!choiceModal.classList.contains('hidden')) closeChoiceModal();
+        if (serviceModal.classList.contains('open')) closeServiceModal();
+      }
+    });
+
+    // Mobile navigation
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const hidden = mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!hidden));
+    });
+    document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Scroll progress
+    const progress = document.getElementById('scrollProgress');
+    window.addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progress.style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+    }, { passive: true });
+
+    // Reveal observer
+    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    }), { threshold: .12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Spotlight & tilt
+    document.querySelectorAll('.service-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const x = e.clientX - r.left;
+        const y = e.clientY - r.top;
+        card.style.setProperty('--mx', x + 'px');
+        card.style.setProperty('--my', y + 'px');
+        if (matchMedia('(hover:hover)').matches) {
+          card.style.transform = `perspective(900px) rotateX(${((y - r.height / 2) / (r.height / 2) * -1.8).toFixed(2)}deg) rotateY(${((x - r.width / 2) / (r.width / 2) * 1.8).toFixed(2)}deg) translateY(-4px)`;
+        }
+      });
+      card.addEventListener('mouseleave', () => card.style.transform = '');
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn =>
+      btn.addEventListener('click', () => btn.closest('.faq-item').classList.toggle('open'))
+    );
+
+    // Ambient connected particles
+    (function () {
+      const canvas = document.getElementById('siteParticleCanvas');
+      const ctx = canvas.getContext('2d');
+      let w = 0, h = 0, particles = [], mouse = { x: null, y: null }, raf;
+
+      function resize() {
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        w = innerWidth;
+        h = innerHeight;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        canvas.style.width = w + 'px';
+        canvas.style.height = h + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        particles = Array.from({ length: w < 640 ? 28 : 55 }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - .5) * .48,
+          vy: (Math.random() - .5) * .48,
+          r: Math.random() * 1.7 + .7
+        }));
+      }
+
+      addEventListener('resize', resize);
+      addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+      addEventListener('mouseleave', () => { mouse.x = null; mouse.y = null; });
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          if (p.y < 0 || p.y > h) p.vy *= -1;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(225,37,27,.34)';
+          ctx.fill();
+          for (let j = i + 1; j < particles.length; j++) {
+            const q = particles[j];
+            const d = Math.hypot(p.x - q.x, p.y - q.y);
+            if (d < 105) {
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(15,23,42,${(1 - d / 105) * .09})`;
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(q.x, q.y);
+              ctx.stroke();
+            }
+          }
+          if (mouse.x !== null) {
+            const d = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+            if (d < 125) {
+              ctx.beginPath();
+              ctx.strokeStyle = `rgba(225,37,27,${(1 - d / 125) * .3})`;
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(mouse.x, mouse.y);
+              ctx.stroke();
+            }
+          }
+        }
+        raf = requestAnimationFrame(draw);
+      }
+
+      resize();
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw();
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) cancelAnimationFrame(raf);
+        else if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw();
+      });
     })();
 
-    (function(){
-      const overlay=document.getElementById('glassOverlay');let transitioning=false;
-      function build(){overlay.innerHTML='';const w=innerWidth,h=innerHeight,cols=w<640?4:6,rows=4,cw=w/cols,ch=h/rows;for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){const el=document.createElement('div');el.className='shard';el.style.left=c*cw+'px';el.style.top=r*ch+'px';el.style.width=Math.ceil(cw+1)+'px';el.style.height=Math.ceil(ch+1)+'px';el.style.setProperty('--jx',(Math.random()*14-7)+'px');el.style.setProperty('--jy',(Math.random()*12-6)+'px');el.style.setProperty('--fx',((c*cw+cw/2-w/2)*.65)+'px');el.style.setProperty('--r1',(Math.random()*8-4)+'deg');el.style.setProperty('--r2',(Math.random()*46-23)+'deg');el.style.animationDelay=((r+c)*.035)+'s';overlay.appendChild(el);}}
-      document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||transitioning||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank'||a.hasAttribute('download'))return;const href=a.getAttribute('href')||'';if(!href||href.startsWith('#')||href.startsWith('tel:')||href.startsWith('https://wa.me'))return;const url=new URL(a.href,location.href);if(url.origin!==location.origin||url.pathname===location.pathname)return;e.preventDefault();transitioning=true;build();overlay.classList.add('active');setTimeout(()=>location.href=url.href,1050);});
-      addEventListener('pageshow',()=>{transitioning=false;overlay.classList.remove('active');overlay.innerHTML='';});
+    // Glass-shatter transition overlay
+    (function () {
+      const overlay = document.getElementById('glassOverlay');
+      let transitioning = false;
+
+      function build() {
+        overlay.innerHTML = '';
+        const w = innerWidth, h = innerHeight, cols = w < 640 ? 4 : 6, rows = 4;
+        const cw = w / cols, ch = h / rows;
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < cols; c++) {
+            const el = document.createElement('div');
+            el.className = 'shard';
+            el.style.left = c * cw + 'px';
+            el.style.top = r * ch + 'px';
+            el.style.width = Math.ceil(cw + 1) + 'px';
+            el.style.height = Math.ceil(ch + 1) + 'px';
+            el.style.clipPath = 'polygon(15% 0,85% 4%,100% 35%,80% 100%,20% 95%,0 30%)';
+            el.style.setProperty('--jx', (Math.random() * 14 - 7) + 'px');
+            el.style.setProperty('--jy', (Math.random() * 12 - 6) + 'px');
+            el.style.setProperty('--fx', ((c * cw + cw / 2 - w / 2) * .65) + 'px');
+            el.style.setProperty('--r1', (Math.random() * 8 - 4) + 'deg');
+            el.style.setProperty('--r2', (Math.random() * 46 - 23) + 'deg');
+            el.style.animationDelay = ((r + c) * .035) + 's';
+            overlay.appendChild(el);
+          }
+        }
+      }
+
+      document.addEventListener('click', e => {
+        const a = e.target.closest('a');
+        if (!a || transitioning || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
+        const href = a.getAttribute('href') || '';
+        if (!href || href.startsWith('#') || href.startsWith('tel:') || href.startsWith('mailto:') || href.startsWith('https://wa.me')) return;
+        const url = new URL(a.href, location.href);
+        if (url.origin !== location.origin || url.pathname === location.pathname) return;
+        e.preventDefault();
+        transitioning = true;
+        build();
+        overlay.classList.add('active');
+        setTimeout(() => location.href = url.href, 1050);
+      });
+
+      addEventListener('pageshow', () => {
+        transitioning = false;
+        overlay.classList.remove('active');
+        overlay.innerHTML = '';
+      });
     })();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
