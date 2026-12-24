@@ -1183,7 +1183,7 @@
       ambulance: 'bhopal-ambulance-service.html',
       homecare: 'bhopal-home-healthcare-support.html',
       equipment: 'bhopal-medical-equipment-on-rent.html',
-      freezer: 'bhopal-dead-body-freezer-box-on-rent.html',
+      freezer: 'dead-body-freezer-box-on-rent.html',
       hearse: 'bhopal-hearse-van-shav-vahini.html',
       shifting: 'bhopal-patient-shifting-hospital-support.html'
     };
@@ -1195,7 +1195,7 @@
       activeServiceId = id;
       choiceModalTitle.textContent = data.title;
       choiceViewServiceLink.href = id === 'freezer'
-        ? 'bhopal-dead-body-freezer-box-on-rent.html'
+        ? 'dead-body-freezer-box-on-rent.html'
         : (servicePages[id] || 'bhopal-ambulance-service.html');
       serviceChoiceModal.classList.remove('hidden');
       serviceChoiceModal.classList.add('flex');
